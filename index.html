@@ -1,0 +1,4451 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="description" content="与网络时间同步的 2027 新年倒计时，为 iPhone 横屏桌摆深度优化。">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="2027 跨年">
+<meta name="apple-touch-fullscreen" content="yes">
+<meta name="application-name" content="2027 跨年">
+<meta name="theme-color" content="#070604">
+<meta name="color-scheme" content="dark">
+<meta name="format-detection" content="telephone=no">
+<title>2027 跨年倒计时 · 距离 2027 元旦</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link id="fontStylesheet" rel="stylesheet" media="print" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600&amp;family=Playfair+Display:wght@600&amp;family=Unbounded:wght@500&amp;display=swap" onload="this.media='all';this.dataset.loaded='1';">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23070604'/%3E%3Cpath d='M32 9c1.4 11.9 9.1 19.6 21 21-11.9 1.4-19.6 9.1-21 21-1.4-11.9-9.1-19.6-21-21 11.9-1.4 19.6-9.1 21-21Z' fill='%23e6bd7b'/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" sizes="180x180" href="data:image/png;base64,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">
+<style>
+:root {
+  --font-ui: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+  --font-song: "Songti SC", "STSong", "Noto Serif SC", "SimSun", "Times New Roman", serif;
+  --font-condensed: "Barlow Condensed", "Arial Narrow", "Helvetica Neue", Arial, sans-serif;
+  --font-wide: "Unbounded", "Avenir Next", "Futura", "Trebuchet MS", sans-serif;
+  --font-serif: "Playfair Display", "Didot", "Bodoni 72", "Songti SC", "Times New Roman", serif;
+  --num-font: var(--font-condensed);
+  --num-weight: 600;
+  --num-tracking: -0.01em;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+[hidden] { display: none !important; }
+
+button, input, select, textarea { font: inherit; color: inherit; }
+button {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  cursor: pointer;
+  -webkit-appearance: none;
+  appearance: none;
+  -webkit-tap-highlight-color: transparent;
+}
+button:disabled { cursor: default; }
+:where(button, a, [tabindex]):focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+html {
+  height: 100%;
+  background: #050403;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  overscroll-behavior: none;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-ui);
+  font-size: 14px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-tap-highlight-color: transparent;
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  user-select: none;
+  touch-action: manipulation;
+  color-scheme: dark;
+}
+
+/* ---------- themes: eye-friendly, high contrast, pure dark ---------- */
+body[data-theme="gold"] {
+  --bg: #070604;
+  --bg-deep: #020201;
+  --ink: #f8f1e3;
+  --muted: rgba(248, 241, 227, 0.66);
+  --faint: rgba(248, 241, 227, 0.34);
+  --accent: #e6bd7b;
+  --accent-strong: #f8dba5;
+  --accent-soft: rgba(230, 189, 123, 0.13);
+  --accent-faint: rgba(230, 189, 123, 0.06);
+  --digit-top: #fffbf2;
+  --digit-mid: #f0dab4;
+  --digit-bottom: #b78848;
+  --digit-glow: rgba(231, 178, 100, 0.32);
+  --halo-a: rgba(158, 104, 32, 0.33);
+  --halo-b: rgba(89, 45, 10, 0.42);
+  --orb-a: rgba(196, 129, 41, 0.23);
+  --orb-b: rgba(100, 27, 22, 0.18);
+  --line: rgba(230, 197, 140, 0.14);
+  --panel: rgba(18, 15, 10, 0.86);
+  --panel-strong: #15110b;
+  --panel-border: rgba(230, 197, 140, 0.19);
+  --panel-hover: rgba(230, 197, 140, 0.09);
+  --shadow: rgba(0, 0, 0, 0.62);
+  --grid: rgba(230, 197, 140, 0.055);
+  --celebrate-bg: #090704;
+  --celebrate-glow: rgba(176, 110, 28, 0.38);
+  --danger: #ff9b9b;
+  --success: #a8d9a3;
+  --dot-idle: rgba(248, 241, 227, 0.42);
+  --theme-color: #070604;
+}
+
+body[data-theme="crimson"] {
+  --bg: #0b0406;
+  --bg-deep: #040102;
+  --ink: #fdf0ee;
+  --muted: rgba(253, 240, 238, 0.65);
+  --faint: rgba(253, 240, 238, 0.34);
+  --accent: #ff7479;
+  --accent-strong: #ffa3a6;
+  --accent-soft: rgba(255, 116, 121, 0.13);
+  --accent-faint: rgba(255, 116, 121, 0.06);
+  --digit-top: #fff9f6;
+  --digit-mid: #f4d1cd;
+  --digit-bottom: #c45a60;
+  --digit-glow: rgba(255, 82, 92, 0.3);
+  --halo-a: rgba(170, 30, 50, 0.38);
+  --halo-b: rgba(80, 11, 27, 0.46);
+  --orb-a: rgba(255, 72, 88, 0.2);
+  --orb-b: rgba(119, 36, 43, 0.2);
+  --line: rgba(255, 151, 154, 0.15);
+  --panel: rgba(23, 11, 14, 0.87);
+  --panel-strong: #180b0e;
+  --panel-border: rgba(255, 151, 154, 0.18);
+  --panel-hover: rgba(255, 151, 154, 0.09);
+  --shadow: rgba(0, 0, 0, 0.66);
+  --grid: rgba(255, 151, 154, 0.055);
+  --celebrate-bg: #0b0305;
+  --celebrate-glow: rgba(173, 28, 52, 0.4);
+  --danger: #ffb1b1;
+  --success: #b7dcb4;
+  --dot-idle: rgba(253, 240, 238, 0.42);
+  --theme-color: #0b0406;
+}
+
+body[data-theme="jade"] {
+  --bg: #02100d;
+  --bg-deep: #010705;
+  --ink: #eefaf5;
+  --muted: rgba(238, 250, 245, 0.64);
+  --faint: rgba(238, 250, 245, 0.33);
+  --accent: #76e4c6;
+  --accent-strong: #b8f7e5;
+  --accent-soft: rgba(118, 228, 198, 0.12);
+  --accent-faint: rgba(118, 228, 198, 0.055);
+  --digit-top: #f6fffb;
+  --digit-mid: #d1f1e6;
+  --digit-bottom: #5a9d8b;
+  --digit-glow: rgba(92, 214, 184, 0.27);
+  --halo-a: rgba(20, 133, 105, 0.32);
+  --halo-b: rgba(7, 65, 61, 0.4);
+  --orb-a: rgba(57, 198, 166, 0.19);
+  --orb-b: rgba(23, 82, 110, 0.2);
+  --line: rgba(143, 236, 212, 0.14);
+  --panel: rgba(7, 20, 17, 0.87);
+  --panel-strong: #071712;
+  --panel-border: rgba(143, 236, 212, 0.18);
+  --panel-hover: rgba(143, 236, 212, 0.08);
+  --shadow: rgba(0, 0, 0, 0.65);
+  --grid: rgba(143, 236, 212, 0.055);
+  --celebrate-bg: #03100d;
+  --celebrate-glow: rgba(21, 147, 119, 0.36);
+  --danger: #ffaeae;
+  --success: #b7e9d8;
+  --dot-idle: rgba(238, 250, 245, 0.42);
+  --theme-color: #02100d;
+}
+
+/* ---------- numeric typefaces ---------- */
+body[data-font="condensed"] .countdown,
+body[data-font="condensed"] .final-number {
+  font-family: var(--font-condensed);
+  font-weight: 600;
+  letter-spacing: -0.012em;
+  --num-tracking: -0.012em;
+}
+body[data-font="wide"] .countdown,
+body[data-font="wide"] .final-number {
+  font-family: var(--font-wide);
+  font-weight: 500;
+  letter-spacing: -0.025em;
+  --num-tracking: -0.025em;
+}
+body[data-font="serif"] .countdown,
+body[data-font="serif"] .final-number {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  letter-spacing: -0.014em;
+  --num-tracking: -0.014em;
+}
+
+/* ---------- app shell & atmosphere ---------- */
+.app {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  height: 100vh;
+  height: 100dvh;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.ambient {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse 88% 72% at 50% 42%, var(--halo-a), transparent 64%),
+    radial-gradient(ellipse 72% 70% at 50% 108%, var(--halo-b), transparent 72%),
+    linear-gradient(180deg, var(--bg) 0%, var(--bg-deep) 100%);
+}
+
+.orb {
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+  filter: blur(16px);
+}
+.orb-a {
+  width: 72vw;
+  height: 72vw;
+  right: -30vw;
+  top: -38vw;
+  background: radial-gradient(circle, var(--orb-a), transparent 66%);
+}
+.orb-b {
+  width: 70vw;
+  height: 70vw;
+  left: -32vw;
+  bottom: -42vw;
+  background: radial-gradient(circle, var(--orb-b), transparent 66%);
+}
+
+.orbit {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  border: 1px solid var(--line);
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 22%, #000 78%, transparent 100%);
+  mask-image: linear-gradient(180deg, transparent 0%, #000 22%, #000 78%, transparent 100%);
+}
+.orbit-a {
+  width: min(150vh, 100vw);
+  opacity: 0.8;
+  box-shadow: inset 0 0 100px var(--accent-faint);
+}
+.orbit-b {
+  width: min(108vh, 72vw);
+  opacity: 0.52;
+}
+.orbit-c {
+  width: min(80vh, 52vw);
+  opacity: 0.28;
+}
+
+.stars {
+  position: absolute;
+  inset: 0;
+  opacity: 0.52;
+  background-image:
+    radial-gradient(circle at 12% 22%, rgba(255, 255, 255, 0.65) 0 0.7px, transparent 1.2px),
+    radial-gradient(circle at 78% 16%, rgba(255, 255, 255, 0.5) 0 0.6px, transparent 1.1px),
+    radial-gradient(circle at 26% 74%, rgba(255, 255, 255, 0.4) 0 0.7px, transparent 1.2px),
+    radial-gradient(circle at 88% 62%, rgba(255, 255, 255, 0.45) 0 0.6px, transparent 1.1px),
+    radial-gradient(circle at 56% 8%, rgba(255, 255, 255, 0.3) 0 0.5px, transparent 1px),
+    radial-gradient(circle at 40% 48%, rgba(255, 255, 255, 0.28) 0 0.5px, transparent 1px),
+    radial-gradient(circle at 70% 84%, rgba(255, 255, 255, 0.32) 0 0.6px, transparent 1px);
+  background-repeat: no-repeat;
+}
+.stars::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    radial-gradient(circle at 8% 58%, rgba(255, 255, 255, 0.32) 0 0.5px, transparent 1px),
+    radial-gradient(circle at 34% 14%, rgba(255, 255, 255, 0.36) 0 0.5px, transparent 1px),
+    radial-gradient(circle at 64% 72%, rgba(255, 255, 255, 0.28) 0 0.5px, transparent 1px),
+    radial-gradient(circle at 92% 34%, rgba(255, 255, 255, 0.3) 0 0.5px, transparent 1px),
+    radial-gradient(circle at 48% 88%, rgba(255, 255, 255, 0.22) 0 0.5px, transparent 1px);
+  background-repeat: no-repeat;
+}
+
+.grain {
+  position: absolute;
+  inset: 0;
+  opacity: 0.055;
+  mix-blend-mode: soft-light;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='.6'/%3E%3C/svg%3E");
+  background-size: 180px 180px;
+}
+
+/* ---------- HUD ---------- */
+.sync-pill {
+  position: absolute;
+  top: calc(env(safe-area-inset-top, 0px) + 12px);
+  left: calc(env(safe-area-inset-left, 0px) + 14px);
+  z-index: 35;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 32px;
+  padding: 0 11px;
+  border: 1px solid var(--panel-border);
+  border-radius: 999px;
+  background: var(--panel);
+  color: var(--muted);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  line-height: 1;
+  white-space: nowrap;
+  opacity: 0.72;
+  -webkit-backdrop-filter: blur(16px);
+  backdrop-filter: blur(16px);
+  transition: opacity 0.25s ease, border-color 0.25s ease, transform 0.25s ease;
+}
+.sync-pill::after {
+  content: "";
+  position: absolute;
+  inset: -7px;
+}
+.sync-pill:hover,
+.sync-pill:active { opacity: 1; border-color: var(--accent); }
+.sync-pill:active { transform: scale(0.98); }
+.sync-dot {
+  width: 6px;
+  height: 6px;
+  flex: 0 0 auto;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 12px var(--accent);
+}
+.sync-pill[data-state="local"] .sync-dot { background: var(--dot-idle); box-shadow: none; }
+.sync-pill[data-state="cached"] .sync-dot { background: var(--accent); box-shadow: 0 0 9px var(--accent); }
+.sync-pill[data-state="syncing"] .sync-dot { animation: syncPulse 1.1s ease-in-out infinite; }
+.sync-label { color: var(--ink); font-weight: 600; }
+.sync-rtt {
+  color: var(--accent);
+  font-size: 9px;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.06em;
+  opacity: 0.9;
+}
+body.is-final .sync-pill { visibility: hidden; }
+body.modal-open .sync-pill { pointer-events: none; }
+
+.portrait-hint {
+  position: absolute;
+  top: calc(env(safe-area-inset-top, 0px) + 12px);
+  right: calc(env(safe-area-inset-right, 0px) + 14px);
+  z-index: 33;
+  display: none;
+  align-items: center;
+  gap: 7px;
+  height: 32px;
+  padding: 0 11px;
+  border: 1px solid var(--panel-border);
+  border-radius: 999px;
+  background: var(--panel);
+  color: var(--muted);
+  font-size: 10px;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0.86;
+  -webkit-backdrop-filter: blur(16px);
+  backdrop-filter: blur(16px);
+  transition: opacity 0.25s ease;
+}
+.portrait-hint svg { width: 14px; height: 14px; color: var(--accent); flex: 0 0 auto; }
+@media (orientation: portrait) and (max-width: 700px) {
+  .portrait-hint { display: inline-flex; }
+  body.chrome-open .portrait-hint,
+  body.modal-open .portrait-hint,
+  body.is-final .portrait-hint,
+  body.is-celebrating .portrait-hint { opacity: 0; }
+}
+
+/* ---------- countdown stage ---------- */
+.stage {
+  position: absolute;
+  inset: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-top: max(12px, calc(env(safe-area-inset-top, 0px) + 10px));
+  padding-right: max(12px, calc(env(safe-area-inset-right, 0px) + 6px));
+  padding-bottom: max(12px, calc(env(safe-area-inset-bottom, 0px) + 10px));
+  padding-left: max(12px, calc(env(safe-area-inset-left, 0px) + 6px));
+}
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: 100%;
+  gap: clamp(8px, 1.25vh, 14px);
+}
+
+.hero-heading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: clamp(6px, 0.85vw, 11px);
+  row-gap: 2px;
+  min-width: 0;
+  max-width: 100%;
+  text-align: center;
+}
+.hero-marker {
+  width: clamp(11px, 1.7vh, 15px);
+  height: clamp(11px, 1.7vh, 15px);
+  flex: 0 0 auto;
+  color: var(--accent);
+  filter: drop-shadow(0 0 9px var(--digit-glow));
+}
+.hero-pre {
+  color: var(--muted);
+  font-size: clamp(10px, 1.55vh, 13px);
+  font-weight: 500;
+  letter-spacing: 0.28em;
+  white-space: nowrap;
+}
+.hero-title {
+  margin: 0;
+  color: var(--ink);
+  font-size: clamp(16px, 2.75vh, 24px);
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  line-height: 1.15;
+  max-width: min(68vw, 560px);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  text-shadow: 0 0 28px var(--accent-soft);
+}
+
+.countdown-wrap {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  width: 100%;
+  min-width: 0;
+  padding: 0 2px;
+}
+body.booting .countdown-wrap { opacity: 0; }
+.countdown-wrap { opacity: 1; transition: opacity 0.3s ease; }
+
+.countdown {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  width: max-content;
+  max-width: none;
+  flex: 0 0 auto;
+  gap: 0.085em;
+  font-family: var(--num-font);
+  font-weight: var(--num-weight);
+  font-size: var(--digit-size, clamp(56px, min(20.5vw, 44vh), 330px));
+  line-height: 0.78;
+  letter-spacing: var(--num-tracking);
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum" 1, "lnum" 1;
+  color: var(--digit-mid);
+  filter: drop-shadow(0 0 24px var(--digit-glow));
+  white-space: nowrap;
+}
+.countdown.is-stacked {
+  display: grid;
+  grid-template-columns: max-content max-content;
+  justify-content: center;
+  align-items: start;
+  column-gap: 0.42em;
+  row-gap: 0.34em;
+}
+.countdown.is-stacked .colon { display: none; }
+
+.unit {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: clamp(6px, 1.05vh, 11px);
+  flex: 0 0 auto;
+}
+.digits {
+  display: inline-block;
+  min-width: 2ch;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum" 1, "lnum" 1;
+  color: var(--digit-top);
+  line-height: 0.78;
+  background-image: linear-gradient(180deg, var(--digit-top) 0%, var(--digit-mid) 46%, var(--digit-bottom) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+@supports not ((-webkit-background-clip: text) or (background-clip: text)) {
+  .digits { color: var(--digit-top); -webkit-text-fill-color: currentColor; background-image: none; }
+}
+
+.unit-label {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 0.42em;
+  color: var(--muted);
+  font-size: clamp(10px, 1.85vh, 14px);
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: 0.14em;
+  white-space: nowrap;
+}
+.unit-label .cn { color: var(--ink); opacity: 0.82; font-weight: 500; letter-spacing: 0.14em; }
+.unit-label .en {
+  color: var(--accent);
+  font-size: 0.68em;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  opacity: 0.82;
+}
+.colon {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.16em;
+  width: 0.16em;
+  height: 0.78em;
+  flex: 0 0 auto;
+}
+.colon i {
+  display: block;
+  width: 0.075em;
+  height: 0.075em;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 0.3em var(--accent);
+  opacity: 0.9;
+}
+
+.hero-meta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.55em;
+  max-width: 100%;
+  color: var(--muted);
+  font-size: clamp(9px, 1.3vh, 11.5px);
+  font-weight: 500;
+  line-height: 1.4;
+  letter-spacing: 0.1em;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+.hero-meta .meta-era { color: var(--accent); opacity: 0.95; letter-spacing: 0.12em; }
+.hero-meta .meta-dot { width: 3px; height: 3px; border-radius: 50%; background: var(--faint); flex: 0 0 auto; }
+
+/* ---------- revealable chrome ---------- */
+.chrome-top,
+.chrome-bottom {
+  position: absolute;
+  z-index: 40;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0.26s ease, transform 0.34s cubic-bezier(0.2, 0.8, 0.2, 1), visibility 0s linear 0.34s;
+}
+.chrome-top {
+  top: calc(env(safe-area-inset-top, 0px) + 12px);
+  left: 50%;
+  transform: translate(-50%, -12px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  max-width: calc(100vw - 24px);
+}
+.chrome-bottom {
+  left: 50%;
+  bottom: calc(env(safe-area-inset-bottom, 0px) + 12px);
+  transform: translate(-50%, 16px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  max-width: calc(100vw - 16px);
+}
+body.chrome-open .chrome-top,
+body.chrome-open .chrome-bottom {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transition: opacity 0.26s ease, transform 0.34s cubic-bezier(0.2, 0.8, 0.2, 1), visibility 0s linear 0s;
+}
+body.chrome-open .chrome-top { transform: translate(-50%, 0); }
+body.chrome-open .chrome-bottom { transform: translate(-50%, 0); }
+
+.target-switch {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  height: 40px;
+  padding: 3px;
+  border: 1px solid var(--panel-border);
+  border-radius: 999px;
+  background: var(--panel);
+  box-shadow: 0 12px 38px var(--shadow);
+  -webkit-backdrop-filter: blur(22px);
+  backdrop-filter: blur(22px);
+}
+.target-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 32px;
+  padding: 0 12px;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+  transition: color 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+}
+.target-btn:hover { color: var(--ink); }
+.target-btn.is-active {
+  color: var(--accent-strong);
+  background: var(--accent-soft);
+  border-color: var(--panel-border);
+}
+.btn-short { display: none; }
+
+.icon-btn {
+  display: inline-grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  flex: 0 0 auto;
+  border: 1px solid var(--panel-border);
+  border-radius: 50%;
+  background: var(--panel);
+  color: var(--ink);
+  box-shadow: 0 12px 38px var(--shadow);
+  -webkit-backdrop-filter: blur(22px);
+  backdrop-filter: blur(22px);
+  transition: color 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+}
+.icon-btn:hover { color: var(--accent-strong); border-color: var(--accent); background: var(--panel-strong); }
+.icon-btn svg { width: 19px; height: 19px; }
+
+.dock {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 60px;
+  padding: 7px 12px;
+  border: 1px solid var(--panel-border);
+  border-radius: 26px;
+  background: var(--panel);
+  box-shadow: 0 18px 50px var(--shadow);
+  -webkit-backdrop-filter: blur(24px);
+  backdrop-filter: blur(24px);
+}
+.dock-group { display: flex; align-items: center; gap: 3px; flex: 0 0 auto; }
+.dock-divider { width: 1px; height: 28px; background: var(--line); flex: 0 0 auto; }
+.dock-actions { gap: 2px; }
+
+.font-tool {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  width: 53px;
+  height: 46px;
+  border-radius: 15px;
+  color: var(--muted);
+  transition: color 0.2s ease, background 0.2s ease;
+}
+.font-tool:hover { color: var(--ink); background: var(--panel-hover); }
+.font-tool.is-active { color: var(--accent-strong); background: var(--accent-soft); }
+.font-preview { font-size: 19px; line-height: 1; font-variant-numeric: tabular-nums; }
+.font-preview.condensed { font-family: var(--font-condensed); font-weight: 600; }
+.font-preview.wide { font-family: var(--font-wide); font-weight: 500; font-size: 16px; }
+.font-preview.serif { font-family: var(--font-serif); font-weight: 600; font-size: 18px; }
+.font-label { font-size: 9px; font-weight: 600; line-height: 1; letter-spacing: 0.06em; }
+
+.theme-swatch {
+  position: relative;
+  display: inline-grid;
+  place-items: center;
+  width: 38px;
+  height: 46px;
+  border-radius: 14px;
+  transition: background 0.2s ease;
+}
+.theme-swatch:hover { background: var(--panel-hover); }
+.theme-dot {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+.theme-swatch.is-active .theme-dot {
+  box-shadow: 0 0 0 2px var(--bg), 0 0 0 3.5px var(--accent), 0 0 18px var(--accent-soft);
+  transform: scale(1.04);
+}
+.swatch-gold { background: radial-gradient(circle at 35% 28%, #fff5dd 0%, #e6bd7b 44%, #5d3a14 100%); }
+.swatch-crimson { background: radial-gradient(circle at 35% 28%, #ffd9d4 0%, #ff7479 44%, #4d0d1e 100%); }
+.swatch-jade { background: radial-gradient(circle at 35% 28%, #e7fff8 0%, #76e4c6 44%, #073d35 100%); }
+
+.tool {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  min-width: 46px;
+  height: 46px;
+  padding: 0 7px;
+  border-radius: 15px;
+  color: var(--muted);
+  transition: color 0.2s ease, background 0.2s ease, opacity 0.2s ease;
+}
+.tool:hover { color: var(--ink); background: var(--panel-hover); }
+.tool .sound-wave { transition: opacity 0.2s ease; }
+.tool:not(.is-on) .sound-wave { opacity: 0; }
+.tool svg { width: 20px; height: 20px; flex: 0 0 auto; }
+.tool-label { font-size: 9px; font-weight: 600; line-height: 1; letter-spacing: 0.04em; white-space: nowrap; }
+.tool.is-on { color: var(--accent-strong); background: var(--accent-soft); }
+.tool.is-unavailable { opacity: 0.48; }
+.tool.is-unavailable svg { position: relative; }
+
+.practice-tool {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  height: 46px;
+  padding: 0 15px;
+  border: 1px solid var(--panel-border);
+  border-radius: 16px;
+  color: var(--accent-strong);
+  background: var(--accent-soft);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+  transition: color 0.2s ease, background 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+.practice-tool svg { width: 13px; height: 13px; flex: 0 0 auto; }
+.practice-tool:hover { color: #1c1307; background: var(--accent); border-color: var(--accent); }
+.practice-tool:active { transform: scale(0.98); }
+
+/* ---------- full-screen final ten seconds ---------- */
+.final-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 50% 48%, var(--halo-a), transparent 48%),
+    radial-gradient(ellipse 85% 75% at 50% 110%, var(--halo-b), transparent 72%),
+    linear-gradient(180deg, var(--bg) 0%, var(--bg-deep) 100%);
+  transition: opacity 0.35s ease, visibility 0s linear 0.35s;
+}
+body.is-final .final-layer {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transition: opacity 0.35s ease, visibility 0s linear 0s;
+}
+.final-orbit {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: min(78vh, 78vw);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  border: 1px solid var(--line);
+  transform: translate(-50%, -50%);
+  box-shadow: inset 0 0 110px var(--accent-faint);
+  opacity: 0.9;
+}
+.final-orbit::before,
+.final-orbit::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  border: 1px solid var(--line);
+}
+.final-orbit::before { inset: 7%; opacity: 0.7; }
+.final-orbit::after { inset: 18%; opacity: 0.35; border-style: dashed; }
+
+.final-kicker,
+.final-label {
+  position: absolute;
+  top: calc(env(safe-area-inset-top, 0px) + clamp(14px, 3vh, 22px));
+  left: 50%;
+  z-index: 2;
+  transform: translateX(-50%);
+  text-align: center;
+  white-space: nowrap;
+  max-width: calc(100vw - 40px);
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.final-kicker {
+  font-size: clamp(9px, 1.35vh, 11px);
+  font-weight: 600;
+  letter-spacing: 0.34em;
+  color: var(--accent);
+}
+.final-label {
+  margin-top: clamp(14px, 2.3vh, 22px);
+  color: var(--muted);
+  font-size: clamp(10px, 1.5vh, 12px);
+  font-weight: 500;
+  letter-spacing: 0.14em;
+}
+.final-sub {
+  position: absolute;
+  bottom: calc(env(safe-area-inset-bottom, 0px) + clamp(16px, 3.4vh, 26px));
+  left: 50%;
+  z-index: 2;
+  transform: translateX(-50%);
+  max-width: calc(100vw - 40px);
+  color: var(--muted);
+  font-size: clamp(10px, 1.45vh, 12px);
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-align: center;
+  white-space: nowrap;
+}
+.final-number {
+  position: relative;
+  z-index: 1;
+  display: block;
+  font-family: var(--num-font);
+  font-weight: var(--num-weight);
+  font-size: min(90vh, 72vw);
+  font-size: min(90dvh, 72vw);
+  line-height: 0.78;
+  letter-spacing: var(--num-tracking);
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum" 1, "lnum" 1;
+  color: var(--digit-top);
+  background-image: linear-gradient(180deg, var(--digit-top) 0%, var(--digit-mid) 44%, var(--digit-bottom) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 0 60px var(--digit-glow));
+  will-change: transform;
+}
+@supports not ((-webkit-background-clip: text) or (background-clip: text)) {
+  .final-number { color: var(--digit-top); -webkit-text-fill-color: currentColor; background-image: none; }
+}
+.final-number.beat { animation: finalBeat 0.7s cubic-bezier(0.2, 0.75, 0.2, 1); }
+
+.practice-cancel {
+  position: absolute;
+  right: max(16px, calc(env(safe-area-inset-right, 0px) + 16px));
+  bottom: max(16px, calc(env(safe-area-inset-bottom, 0px) + 16px));
+  z-index: 3;
+  height: 40px;
+  padding: 0 16px;
+  border: 1px solid var(--panel-border);
+  border-radius: 999px;
+  background: var(--panel);
+  color: var(--ink);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  -webkit-backdrop-filter: blur(18px);
+  backdrop-filter: blur(18px);
+  transition: border-color 0.2s ease, color 0.2s ease, background 0.2s ease;
+}
+.practice-cancel:hover { color: var(--accent-strong); border-color: var(--accent); background: var(--panel-strong); }
+
+/* ---------- modal sheets ---------- */
+.sheet-layer {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-top: max(14px, calc(env(safe-area-inset-top, 0px) + 10px));
+  padding-right: max(12px, calc(env(safe-area-inset-right, 0px) + 10px));
+  padding-bottom: max(14px, calc(env(safe-area-inset-bottom, 0px) + 10px));
+  padding-left: max(12px, calc(env(safe-area-inset-left, 0px) + 10px));
+}
+.sheet-scrim {
+  position: absolute;
+  inset: 0;
+  background: rgba(2, 2, 1, 0.7);
+  -webkit-backdrop-filter: blur(15px) saturate(0.8);
+  backdrop-filter: blur(15px) saturate(0.8);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.sheet-layer.is-open .sheet-scrim { opacity: 1; }
+
+.sheet {
+  position: relative;
+  width: min(560px, 100%);
+  max-height: min(88vh, 760px);
+  max-height: min(88dvh, 760px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  touch-action: pan-y;
+  border: 1px solid var(--panel-border);
+  border-radius: 25px;
+  background: var(--panel-strong);
+  box-shadow: 0 30px 100px rgba(0, 0, 0, 0.7);
+  color: var(--ink);
+  opacity: 0;
+  transform: translateY(18px) scale(0.985);
+  transition: opacity 0.3s ease, transform 0.36s cubic-bezier(0.2, 0.8, 0.2, 1);
+  -webkit-backdrop-filter: blur(28px);
+  backdrop-filter: blur(28px);
+  outline: none;
+  -webkit-user-select: text;
+  user-select: text;
+  scrollbar-width: thin;
+  scrollbar-color: var(--panel-border) transparent;
+}
+.sheet::-webkit-scrollbar { width: 6px; }
+.sheet::-webkit-scrollbar-thumb { background: var(--panel-border); border-radius: 99px; }
+.sheet-layer.is-open .sheet { opacity: 1; transform: translateY(0) scale(1); }
+
+.sheet-head {
+  position: sticky;
+  top: 0;
+  z-index: 3;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 20px 22px 15px;
+  background: linear-gradient(180deg, var(--panel-strong) 64%, transparent 100%);
+}
+.sheet-kicker {
+  margin: 0 0 5px;
+  color: var(--accent);
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.26em;
+}
+.sheet-title {
+  margin: 0;
+  font-size: clamp(19px, 2.6vh, 23px);
+  font-weight: 600;
+  letter-spacing: 0.05em;
+}
+.sheet-sub {
+  margin: 6px 0 0;
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.55;
+}
+.sheet-close {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  flex: 0 0 auto;
+  border: 1px solid var(--panel-border);
+  border-radius: 50%;
+  background: var(--panel-hover);
+  color: var(--ink);
+  transition: color 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+}
+.sheet-close:hover { color: var(--accent-strong); border-color: var(--accent); background: var(--accent-soft); }
+.sheet-close svg { width: 16px; height: 16px; }
+
+.sheet-body { padding: 0 22px 22px; }
+
+.form-section { padding: 16px 0 2px; border-top: 1px solid var(--line); }
+.form-section:first-child { border-top: 0; padding-top: 2px; }
+.section-title {
+  margin: 0 0 12px;
+  color: var(--muted);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.19em;
+}
+.section-note {
+  margin: 8px 0 0;
+  color: var(--faint);
+  font-size: 10px;
+  line-height: 1.65;
+}
+
+.preset-row { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 16px; }
+.preset-btn {
+  height: 38px;
+  padding: 0 14px;
+  border: 1px solid var(--panel-border);
+  border-radius: 999px;
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  background: transparent;
+  transition: color 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+}
+.preset-btn:hover { color: var(--ink); background: var(--panel-hover); }
+.preset-btn.is-active { color: var(--accent-strong); background: var(--accent-soft); border-color: var(--accent); }
+
+.custom-form { display: flex; flex-direction: column; gap: 12px; }
+.field { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.field > span {
+  color: var(--muted);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+}
+.field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.field input,
+.field select {
+  width: 100%;
+  min-width: 0;
+  height: 44px;
+  padding: 0 12px;
+  border: 1px solid var(--panel-border);
+  border-radius: 12px;
+  outline: none;
+  background-color: rgba(255, 255, 255, 0.035);
+  color: var(--ink);
+  font-family: var(--font-ui);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.2;
+  -webkit-appearance: none;
+  appearance: none;
+  color-scheme: dark;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+.field input:hover,
+.field select:hover { background-color: rgba(255, 255, 255, 0.05); }
+.field input:focus,
+.field select:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+.field input::placeholder { color: var(--faint); }
+.field select {
+  padding-right: 34px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.2 6 6.2l5-5' fill='none' stroke='%23e6bd7b' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 13px center;
+}
+.field select option { background: var(--panel-strong); color: var(--ink); }
+.field input[type="date"],
+.field input[type="time"] { -webkit-appearance: none; appearance: none; }
+.field input[type="date"]::-webkit-date-and-time-value,
+.field input[type="time"]::-webkit-date-and-time-value { text-align: left; }
+.form-hint {
+  min-height: 1.6em;
+  margin: 0;
+  color: var(--muted);
+  font-size: 10px;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+}
+.form-error {
+  margin: 0;
+  padding: 8px 10px;
+  border: 1px solid rgba(255, 130, 130, 0.22);
+  border-radius: 9px;
+  background: rgba(255, 90, 90, 0.07);
+  color: var(--danger);
+  font-size: 11px;
+  line-height: 1.5;
+}
+.form-actions { display: flex; justify-content: flex-end; padding-top: 2px; }
+
+.primary-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 0 22px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, var(--accent-strong), var(--accent));
+  color: #1d1306;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  box-shadow: 0 9px 28px var(--accent-soft);
+  transition: filter 0.2s ease, transform 0.2s ease, opacity 0.2s ease;
+}
+.primary-btn:hover { filter: brightness(1.06); }
+.primary-btn:active { transform: scale(0.98); }
+.primary-btn[disabled] { opacity: 0.5; cursor: default; }
+.primary-btn svg { width: 15px; height: 15px; }
+
+.switch-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 11px 0;
+  border-top: 1px solid var(--line);
+}
+.switch-row:first-of-type { border-top: 0; padding-top: 2px; }
+.switch-copy { min-width: 0; }
+.switch-name { color: var(--ink); font-size: 12px; font-weight: 600; letter-spacing: 0.02em; }
+.switch-desc { margin-top: 2px; color: var(--faint); font-size: 10px; line-height: 1.5; }
+.switch {
+  position: relative;
+  width: 48px;
+  height: 28px;
+  flex: 0 0 auto;
+  border: 1px solid var(--panel-border);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.06);
+  transition: background 0.22s ease, border-color 0.22s ease, opacity 0.22s ease;
+}
+.switch::after {
+  content: "";
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--muted);
+  box-shadow: 0 2px 7px rgba(0, 0, 0, 0.4);
+  transition: transform 0.24s cubic-bezier(0.2, 0.8, 0.2, 1), background 0.22s ease;
+}
+.switch[aria-checked="true"] { background: var(--accent-soft); border-color: var(--accent); }
+.switch[aria-checked="true"]::after { transform: translateX(20px); background: var(--accent-strong); }
+.switch.is-unavailable { opacity: 0.45; }
+
+.sheet-footnote {
+  margin: 16px 0 0;
+  padding-top: 13px;
+  border-top: 1px solid var(--line);
+  color: var(--faint);
+  font-size: 9.5px;
+  line-height: 1.7;
+  letter-spacing: 0.02em;
+}
+
+/* ---------- sync sheet ---------- */
+.sync-hero {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 12px 14px;
+  border: 1px solid var(--panel-border);
+  border-radius: 16px;
+  background: var(--accent-faint);
+}
+.sync-hero-copy { min-width: 0; flex: 1 1 auto; }
+.sync-refresh {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  flex: 0 0 auto;
+  border: 1px solid var(--panel-border);
+  border-radius: 50%;
+  background: var(--panel-hover);
+  color: var(--accent-strong);
+  transition: color 0.2s ease, border-color 0.2s ease, background 0.2s ease, opacity 0.2s ease;
+}
+.sync-refresh:hover { color: var(--ink); border-color: var(--accent); background: var(--accent-soft); }
+.sync-refresh:disabled { opacity: 0.45; cursor: default; }
+.sync-refresh svg { width: 17px; height: 17px; }
+.sync-refresh.is-loading svg { animation: spin 0.9s linear infinite; }
+.sync-state-icon {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  flex: 0 0 auto;
+  border: 1px solid var(--panel-border);
+  border-radius: 50%;
+  background: var(--panel-strong);
+}
+.sync-state-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 16px var(--accent);
+}
+.sync-state-icon[data-state="local"] .sync-state-dot { background: var(--dot-idle); box-shadow: none; }
+.sync-state-icon[data-state="syncing"] .sync-state-dot { animation: syncPulse 1.1s ease-in-out infinite; }
+.sync-state-title { color: var(--ink); font-size: 13px; font-weight: 600; letter-spacing: 0.02em; }
+.sync-state-desc { margin-top: 2px; color: var(--muted); font-size: 10.5px; line-height: 1.55; }
+.sync-stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0;
+  margin: 16px 0 0;
+  border-top: 1px solid var(--line);
+}
+.sync-stat {
+  min-width: 0;
+  padding: 13px 0;
+  border-bottom: 1px solid var(--line);
+}
+.sync-stat:nth-child(odd) { padding-right: 14px; border-right: 1px solid var(--line); }
+.sync-stat:nth-child(even) { padding-left: 14px; }
+.sync-stat dt {
+  color: var(--faint);
+  font-size: 9.5px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+}
+.sync-stat dd {
+  margin: 4px 0 0;
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.3;
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+.sync-stat dd small {
+  display: block;
+  margin-top: 2px;
+  color: var(--faint);
+  font-size: 9.5px;
+  font-weight: 400;
+  line-height: 1.45;
+  letter-spacing: 0.01em;
+  overflow-wrap: anywhere;
+}
+.sync-formula {
+  margin: 14px 0 0;
+  color: var(--muted);
+  font-size: 10px;
+  line-height: 1.7;
+}
+.sync-formula code {
+  color: var(--accent-strong);
+  font-family: "SF Mono", ui-monospace, Menlo, Consolas, monospace;
+  font-size: 9.5px;
+  white-space: nowrap;
+}
+.sync-actions { display: flex; justify-content: flex-end; margin-top: 16px; }
+.sync-actions .primary-btn { width: 100%; }
+.spinner {
+  width: 14px;
+  height: 14px;
+  border: 2px solid rgba(29, 19, 6, 0.3);
+  border-top-color: #1d1306;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+/* ---------- celebration ---------- */
+.celebration {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse 72% 64% at 50% 48%, var(--celebrate-glow), transparent 60%),
+    radial-gradient(ellipse 80% 75% at 50% 108%, var(--halo-b), transparent 72%),
+    linear-gradient(180deg, var(--celebrate-bg), var(--bg-deep));
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0.5s ease, visibility 0s linear 0.5s;
+}
+.celebration.is-open {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transition: opacity 0.5s ease, visibility 0s linear 0s;
+}
+.celebration-canvas {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.celebration-vignette {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse at 50% 46%, transparent 24%, rgba(0, 0, 0, 0.5) 100%),
+    linear-gradient(180deg, rgba(0, 0, 0, 0.16), transparent 28%, transparent 72%, rgba(0, 0, 0, 0.28));
+}
+.celebration-content {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  padding-top: max(16px, calc(env(safe-area-inset-top, 0px) + 10px));
+  padding-right: max(14px, env(safe-area-inset-right, 0px));
+  padding-bottom: max(16px, calc(env(safe-area-inset-bottom, 0px) + 10px));
+  padding-left: max(14px, env(safe-area-inset-left, 0px));
+  text-align: center;
+}
+.celebration.is-open .celebration-content { animation: celebrationRise 1s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+.celebration-kicker {
+  margin: 0 0 clamp(10px, 2.1vh, 18px);
+  color: var(--accent);
+  font-size: clamp(9px, 1.35vh, 11px);
+  font-weight: 600;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+}
+.celebration-title {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0;
+  font-weight: 400;
+  line-height: 1;
+  text-wrap: balance;
+}
+.celebration-year {
+  display: block;
+  font-family: var(--font-serif);
+  font-weight: 600;
+  font-size: clamp(64px, min(34vh, 30vw), 270px);
+  font-size: clamp(64px, min(34dvh, 30vw), 270px);
+  line-height: 0.82;
+  letter-spacing: -0.02em;
+  font-variant-numeric: tabular-nums;
+  color: var(--digit-top);
+  background-image: linear-gradient(180deg, var(--digit-top) 0%, var(--digit-mid) 48%, var(--digit-bottom) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 0 38px var(--digit-glow));
+}
+@supports not ((-webkit-background-clip: text) or (background-clip: text)) {
+  .celebration-year { color: var(--digit-top); -webkit-text-fill-color: currentColor; background-image: none; }
+}
+.celebration-words {
+  display: block;
+  margin-top: clamp(6px, 1.4vh, 12px);
+  padding-left: 0.16em;
+  color: var(--ink);
+  font-family: var(--font-song);
+  font-weight: 600;
+  font-size: clamp(24px, min(11.5vh, 15vw), 92px);
+  font-size: clamp(24px, min(11.5dvh, 15vw), 92px);
+  line-height: 1.12;
+  letter-spacing: 0.16em;
+  text-shadow: 0 0 50px var(--digit-glow), 0 2px 22px rgba(0, 0, 0, 0.45);
+}
+.celebration-sub {
+  margin: clamp(11px, 2.5vh, 20px) 0 0;
+  max-width: 90vw;
+  color: var(--muted);
+  font-size: clamp(10px, 1.5vh, 12.5px);
+  font-weight: 500;
+  letter-spacing: 0.15em;
+  line-height: 1.6;
+}
+.celebration-close {
+  margin-top: clamp(17px, 3.5vh, 28px);
+  height: 44px;
+  padding: 0 22px;
+  border: 1px solid var(--panel-border);
+  border-radius: 999px;
+  background: var(--panel);
+  color: var(--ink);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  -webkit-backdrop-filter: blur(18px);
+  backdrop-filter: blur(18px);
+  transition: color 0.2s ease, border-color 0.2s ease, background 0.2s ease, transform 0.2s ease;
+}
+.celebration-close:hover { color: var(--accent-strong); border-color: var(--accent); background: var(--panel-strong); }
+.celebration-close:active { transform: scale(0.98); }
+
+/* ---------- toast & misc ---------- */
+.toast {
+  position: fixed;
+  left: 50%;
+  bottom: calc(env(safe-area-inset-bottom, 0px) + 90px);
+  z-index: 130;
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  max-width: min(92vw, 480px);
+  padding: 11px 15px;
+  border: 1px solid var(--panel-border);
+  border-radius: 14px;
+  background: var(--panel-strong);
+  color: var(--ink);
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 1.5;
+  letter-spacing: 0.01em;
+  box-shadow: 0 16px 50px rgba(0, 0, 0, 0.55);
+  opacity: 0;
+  visibility: hidden;
+  transform: translate(-50%, 10px);
+  transition: opacity 0.26s ease, transform 0.26s ease, visibility 0s linear 0.26s;
+  pointer-events: none;
+  -webkit-backdrop-filter: blur(18px);
+  backdrop-filter: blur(18px);
+}
+.toast.is-visible {
+  opacity: 1;
+  visibility: visible;
+  transform: translate(-50%, 0);
+  transition: opacity 0.26s ease, transform 0.26s ease, visibility 0s linear 0s;
+}
+.toast-mark {
+  width: 6px;
+  height: 6px;
+  flex: 0 0 auto;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 10px var(--accent);
+}
+
+.noscript {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background: #070604;
+  color: #f8f1e3;
+  text-align: center;
+  font: 16px/1.6 -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif;
+}
+
+/* ---------- motion ---------- */
+@keyframes syncPulse {
+  0%, 100% { opacity: 0.38; transform: scale(0.82); }
+  50% { opacity: 1; transform: scale(1); }
+}
+@keyframes finalBeat {
+  0% { transform: scale(0.955); filter: drop-shadow(0 0 26px var(--digit-glow)) brightness(1.28); }
+  38% { transform: scale(1.025); filter: drop-shadow(0 0 78px var(--digit-glow)) brightness(1.1); }
+  100% { transform: scale(1); filter: drop-shadow(0 0 60px var(--digit-glow)) brightness(1); }
+}
+@keyframes celebrationRise {
+  from { opacity: 0; transform: translateY(18px) scale(0.985); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+
+body.cursor-idle,
+body.cursor-idle * { cursor: none !important; }
+
+/* ---------- smaller / portrait layouts ---------- */
+@media (max-width: 760px) {
+  .btn-long { display: none; }
+  .btn-short { display: inline; }
+  .target-btn { padding: 0 11px; }
+}
+@media (max-width: 560px) {
+  .sync-pill { width: auto; padding: 0 10px; gap: 6px; justify-content: flex-start; }
+  .sync-label { display: inline; }
+  .sync-rtt { display: none; }
+  body.chrome-open .sync-pill { width: 34px; padding: 0; gap: 0; justify-content: center; }
+  body.chrome-open .sync-label { display: none; }
+  .chrome-top { gap: 7px; }
+  .target-switch { height: 38px; padding: 2px; }
+  .target-btn { height: 32px; padding: 0 10px; font-size: 10.5px; }
+  .icon-btn { width: 38px; height: 38px; }
+  .dock {
+    flex-wrap: wrap;
+    justify-content: center;
+    width: calc(100vw - 20px);
+    max-width: 420px;
+    gap: 4px 6px;
+    padding: 7px 9px;
+    border-radius: 22px;
+  }
+  .dock-divider { display: none; }
+  .font-tool { width: 48px; height: 44px; }
+  .theme-swatch { width: 34px; height: 44px; }
+  .tool { height: 44px; min-width: 43px; padding: 0 5px; }
+  .practice-tool { height: 44px; padding: 0 12px; }
+  .dock-actions { flex-wrap: nowrap; }
+  .sheet { border-radius: 22px; }
+  .sheet-head { padding: 17px 17px 13px; }
+  .sheet-body { padding: 0 17px 18px; }
+  .field-row { grid-template-columns: 1fr; }
+}
+@media (max-height: 390px) and (orientation: landscape) {
+  .hero { gap: 6px; }
+  .hero-title { font-size: clamp(15px, 2.6vh, 20px); }
+  .unit-label { gap: 0.35em; }
+  .dock { min-height: 56px; padding: 6px 11px; }
+  .font-tool, .theme-swatch, .tool, .practice-tool { height: 44px; }
+  .sheet { max-height: 90dvh; }
+}
+@media (orientation: portrait) and (max-width: 700px) {
+  .countdown.is-stacked .unit { min-width: 0; }
+  .portrait-hint { display: inline-flex; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .final-number.beat { animation: none; }
+}
+</style>
+</head>
+<body data-theme="gold" data-font="condensed" class="booting">
+<div class="app" id="app">
+
+  <div class="ambient" aria-hidden="true">
+    <div class="orb orb-a"></div>
+    <div class="orb orb-b"></div>
+    <div class="orbit orbit-a"></div>
+    <div class="orbit orbit-b"></div>
+    <div class="orbit orbit-c"></div>
+    <div class="stars"></div>
+    <div class="grain"></div>
+  </div>
+
+  <main class="stage" id="stage">
+    <section class="hero" id="hero" aria-labelledby="heroTitle">
+      <div class="hero-heading">
+        <svg class="hero-marker" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 1.6c.8 6.1 4.3 9.6 10.4 10.4-6.1.8-9.6 4.3-10.4 10.4C11.2 16.3 7.7 12.8 1.6 12 7.7 11.2 11.2 7.7 12 1.6Z"/></svg>
+        <span class="hero-pre" id="heroPre">距离</span>
+        <h1 class="hero-title" id="heroTitle">2027 元旦</h1>
+      </div>
+
+      <div class="countdown-wrap" id="countdownWrap">
+        <div class="countdown" id="countdown" role="timer" aria-live="off" aria-label="距离 2027 元旦还有 1 天 11 小时 46 分 35 秒">
+          <div class="unit" data-unit="days">
+            <span class="digits" id="days">00</span>
+            <span class="unit-label"><span class="cn">天</span><span class="en">DAYS</span></span>
+          </div>
+          <span class="colon" aria-hidden="true"><i></i><i></i></span>
+          <div class="unit" data-unit="hours">
+            <span class="digits" id="hours">00</span>
+            <span class="unit-label"><span class="cn">时</span><span class="en">HRS</span></span>
+          </div>
+          <span class="colon" aria-hidden="true"><i></i><i></i></span>
+          <div class="unit" data-unit="minutes">
+            <span class="digits" id="minutes">00</span>
+            <span class="unit-label"><span class="cn">分</span><span class="en">MIN</span></span>
+          </div>
+          <span class="colon" aria-hidden="true"><i></i><i></i></span>
+          <div class="unit" data-unit="seconds">
+            <span class="digits" id="seconds">00</span>
+            <span class="unit-label"><span class="cn">秒</span><span class="en">SEC</span></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-meta" id="heroMeta">
+        <span class="meta-era" id="heroEra">新岁启封</span>
+        <span class="meta-dot" aria-hidden="true"></span>
+        <span id="heroDateTime">2027.01.01 00:00:00</span>
+        <span class="meta-dot" aria-hidden="true"></span>
+        <span id="heroTz">UTC+8</span>
+      </div>
+    </section>
+  </main>
+
+  <button class="sync-pill" id="syncPill" type="button" data-state="syncing" aria-haspopup="dialog" aria-controls="syncLayer" aria-expanded="false" aria-label="时间同步状态：正在校时。点击查看详情">
+    <span class="sync-dot" aria-hidden="true"></span>
+    <span class="sync-label" id="syncLabel">校时中</span>
+    <span class="sync-rtt" id="syncRtt">···</span>
+  </button>
+
+  <div class="portrait-hint" id="portraitHint" aria-hidden="true">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.5" width="10" height="19" rx="2.4"/><path d="M3.5 9a9 9 0 0 0 2 6M20.5 9a9 9 0 0 1-2 6"/><path d="M2.7 7.6 3.5 9l1.5-.8M21.3 7.6 20.5 9l-1.5-.8"/></svg>
+    <span>横屏查看效果最佳</span>
+  </div>
+
+  <header class="chrome-top" id="chromeTop" data-no-toggle aria-hidden="true" inert>
+    <div class="target-switch" role="group" aria-label="目标切换">
+      <button class="target-btn is-active" type="button" data-target-choice="newyear" aria-pressed="true">
+        <span class="btn-long">2027 元旦</span><span class="btn-short">元旦</span>
+      </button>
+      <button class="target-btn" type="button" data-target-choice="spring" aria-pressed="false">
+        <span class="btn-long">2027 春节</span><span class="btn-short">春节</span>
+      </button>
+      <button class="target-btn" id="customChoiceBtn" type="button" aria-pressed="false">
+        <span class="btn-long">自定义</span><span class="btn-short">自定义</span>
+      </button>
+    </div>
+    <button class="icon-btn" id="settingsBtn" type="button" aria-label="打开设置" aria-haspopup="dialog" aria-controls="settingsLayer" aria-expanded="false" title="设置">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2.2"/><circle cx="9" cy="17" r="2.2"/></svg>
+    </button>
+  </header>
+
+  <footer class="chrome-bottom" id="chromeBottom" data-no-toggle aria-hidden="true" inert>
+    <div class="dock" role="toolbar" aria-label="倒计时控制">
+      <div class="dock-group" role="group" aria-label="数字字体">
+        <button class="font-tool is-active" type="button" data-font-choice="condensed" aria-pressed="true" aria-label="切换为复古窄高字体" title="复古报站牌 · 窄高力量">
+          <span class="font-preview condensed" aria-hidden="true">01</span>
+          <span class="font-label">窄高</span>
+        </button>
+        <button class="font-tool" type="button" data-font-choice="wide" aria-pressed="false" aria-label="切换为未来宽体字体" title="未来几何 · 极简宽体">
+          <span class="font-preview wide" aria-hidden="true">01</span>
+          <span class="font-label">宽体</span>
+        </button>
+        <button class="font-tool" type="button" data-font-choice="serif" aria-pressed="false" aria-label="切换为优雅衬线字体" title="高级杂志 · 优雅衬线">
+          <span class="font-preview serif" aria-hidden="true">01</span>
+          <span class="font-label">衬线</span>
+        </button>
+      </div>
+
+      <span class="dock-divider" aria-hidden="true"></span>
+
+      <div class="dock-group" role="group" aria-label="主题">
+        <button class="theme-swatch is-active" type="button" data-theme-choice="gold" aria-pressed="true" aria-label="主题：深夜鎏金" title="深夜鎏金">
+          <span class="theme-dot swatch-gold" aria-hidden="true"></span>
+        </button>
+        <button class="theme-swatch" type="button" data-theme-choice="crimson" aria-pressed="false" aria-label="主题：绯红暗夜" title="绯红暗夜">
+          <span class="theme-dot swatch-crimson" aria-hidden="true"></span>
+        </button>
+        <button class="theme-swatch" type="button" data-theme-choice="jade" aria-pressed="false" aria-label="主题：松石极夜" title="松石极夜">
+          <span class="theme-dot swatch-jade" aria-hidden="true"></span>
+        </button>
+      </div>
+
+      <span class="dock-divider" aria-hidden="true"></span>
+
+      <div class="dock-group dock-actions" role="group" aria-label="声音与屏幕">
+        <button class="tool is-on" id="soundBtn" type="button" aria-pressed="true" aria-label="提示音：开。点击静音" title="提示音">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5v5h3.2L12 18V6L7.2 9.5H4Z"/><path class="sound-wave" d="M15.2 8.4a5 5 0 0 1 0 7.2M17.7 5.9a8.5 8.5 0 0 1 0 12.2"/></svg>
+          <span class="tool-label" id="soundLabel">声音</span>
+        </button>
+        <button class="tool" id="wakeBtn" type="button" aria-pressed="false" aria-label="屏幕常亮：关。点击开启" title="屏幕常亮">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2.5"/><path d="M9 7.2h6M12 16.5v2.4"/></svg>
+          <span class="tool-label" id="wakeLabel">常亮</span>
+        </button>
+        <button class="practice-tool" id="practiceBtn" type="button" aria-label="演练十秒跨年倒数" title="预演最后十秒">
+          <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4.2 2.3a.8.8 0 0 1 1.2-.7l8 5.7a.8.8 0 0 1 0 1.4l-8 5.7a.8.8 0 0 1-1.2-.7V2.3Z"/></svg>
+          <span>演练 10 秒</span>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <section class="final-layer" id="finalLayer" aria-hidden="true">
+    <div class="final-orbit" aria-hidden="true"></div>
+    <div class="final-kicker" id="finalKicker">最后十秒</div>
+    <div class="final-label" id="finalLabel">2027 元旦</div>
+    <div class="final-number" id="finalNumber" aria-hidden="true">10</div>
+    <div class="final-sub" id="finalSub">时间即将抵达</div>
+    <button class="practice-cancel" id="practiceCancel" type="button" hidden>结束演练</button>
+  </section>
+
+  <div class="sheet-layer" id="settingsLayer" role="presentation" hidden>
+    <div class="sheet-scrim" id="settingsScrim"></div>
+    <section class="sheet" id="settingsSheet" role="dialog" aria-modal="true" aria-labelledby="settingsTitle" tabindex="-1">
+      <header class="sheet-head">
+        <div>
+          <p class="sheet-kicker">PREFERENCES</p>
+          <h2 class="sheet-title" id="settingsTitle">设置</h2>
+          <p class="sheet-sub">目标、时区与设备偏好都会自动保存在这台设备上。</p>
+        </div>
+        <button class="sheet-close" id="settingsClose" type="button" aria-label="关闭设置" title="关闭">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+        </button>
+      </header>
+      <div class="sheet-body">
+        <div class="form-section">
+          <h3 class="section-title">目标时刻</h3>
+          <div class="preset-row" role="group" aria-label="预设目标">
+            <button class="preset-btn" type="button" data-target-choice="newyear" aria-pressed="true">2027 元旦</button>
+            <button class="preset-btn" type="button" data-target-choice="spring" aria-pressed="false">2027 春节 · 丁未羊年</button>
+          </div>
+
+          <form class="custom-form" id="customForm" novalidate>
+            <label class="field">
+              <span>名称（可选）</span>
+              <input id="customName" name="customName" type="text" maxlength="24" placeholder="例如：我的跨年时刻" autocomplete="off" autocapitalize="off" spellcheck="false">
+            </label>
+            <div class="field-row">
+              <label class="field">
+                <span>日期</span>
+                <input id="customDate" name="customDate" type="date" required>
+              </label>
+              <label class="field">
+                <span>时间</span>
+                <input id="customTime" name="customTime" type="time" step="1" required>
+              </label>
+            </div>
+            <label class="field">
+              <span>时区</span>
+              <select id="customTz" name="customTz"></select>
+            </label>
+            <p class="form-hint" id="customHint">填写日期、时间与时区后，会在此显示换算结果。</p>
+            <p class="form-error" id="customError" role="alert" hidden></p>
+            <div class="form-actions">
+              <button class="primary-btn" id="customSubmit" type="submit">应用此时刻</button>
+            </div>
+          </form>
+        </div>
+
+        <div class="form-section">
+          <h3 class="section-title">显示与声音</h3>
+          <div class="switch-row">
+            <div class="switch-copy">
+              <div class="switch-name">跨年提示音</div>
+              <div class="switch-desc">最后十秒的滴答声与零点钟声，均由浏览器实时合成。</div>
+            </div>
+            <button class="switch" id="soundSwitch" type="button" role="switch" aria-checked="true" aria-label="跨年提示音"></button>
+          </div>
+          <div class="switch-row">
+            <div class="switch-copy">
+              <div class="switch-name">屏幕常亮</div>
+              <div class="switch-desc" id="wakeNote">使用 Screen Wake Lock，让横屏桌摆不自动熄屏。</div>
+            </div>
+            <button class="switch" id="wakeSwitch" type="button" role="switch" aria-checked="false" aria-label="屏幕常亮"></button>
+          </div>
+        </div>
+
+        <div class="form-section">
+          <h3 class="section-title">设备上的小提示</h3>
+          <p class="section-note">在 iPhone Safari 中打开本页，点分享按钮并选择「添加到主屏幕」，之后从主屏幕启动即可无地址栏全屏运行。横屏摆放时，轻点画面可呼出控制栏，再点空白处收起。电脑端快捷键：S 控制栏 · P 演练 · M 静音 · Esc 关闭。</p>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div class="sheet-layer" id="syncLayer" role="presentation" hidden>
+    <div class="sheet-scrim" id="syncScrim"></div>
+    <section class="sheet sheet-sync" id="syncSheet" role="dialog" aria-modal="true" aria-labelledby="syncTitle" tabindex="-1">
+      <header class="sheet-head">
+        <div>
+          <p class="sheet-kicker">NETWORK TIME</p>
+          <h2 class="sheet-title" id="syncTitle">时间同步</h2>
+          <p class="sheet-sub">手机与电脑同时打开时，用网络时间对齐倒计时。</p>
+        </div>
+        <button class="sheet-close" id="syncClose" type="button" aria-label="关闭时间同步" title="关闭">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+        </button>
+      </header>
+      <div class="sheet-body">
+        <div class="sync-hero">
+          <div class="sync-state-icon" id="syncStateIcon" data-state="syncing" aria-hidden="true"><span class="sync-state-dot"></span></div>
+          <div class="sync-hero-copy">
+            <div class="sync-state-title" id="syncStateTitle">正在与网络时间对齐</div>
+            <div class="sync-state-desc" id="syncStateDesc">正在请求 timeapi.io，失败时会自动切换到备用授时源。</div>
+          </div>
+          <button class="sync-refresh" id="resyncTopBtn" type="button" aria-label="立即重新校时" title="立即重新校时">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.35 6.05"/><path d="M20 4.5V11h-6.5"/></svg>
+          </button>
+        </div>
+        <dl class="sync-stats">
+          <div class="sync-stat">
+            <dt>授时源</dt>
+            <dd id="syncSource">—</dd>
+          </div>
+          <div class="sync-stat">
+            <dt>时钟偏差</dt>
+            <dd><span id="syncOffset">—</span><small id="syncOffsetHint">网络时间 − 本机时间</small></dd>
+          </div>
+          <div class="sync-stat">
+            <dt>往返延迟 RTT</dt>
+            <dd><span id="syncRttValue">—</span><small>请求发出到响应解析完成</small></dd>
+          </div>
+          <div class="sync-stat">
+            <dt>上次校时</dt>
+            <dd id="syncLast">—</dd>
+          </div>
+          <div class="sync-stat">
+            <dt>下次自动校时</dt>
+            <dd id="syncNext">—</dd>
+          </div>
+        </dl>
+        <p class="sync-formula">采用往返中点校时：校时前记录 <code>t0</code>，收到响应记录 <code>t1</code>，以 <code>(t0 + t1) / 2</code> 作为本机时刻扣除网络耗时；之后完全由 <code>performance.now()</code> 单调时钟驱动走时，每 5 分钟后台静默复核一次。最多显示一位小数的毫秒偏差仅供了解，不影响倒计时精度。</p>
+        <div class="sync-actions">
+          <button class="primary-btn" id="resyncBtn" type="button"><span class="spinner" id="resyncSpinner" hidden aria-hidden="true"></span><span id="resyncLabel">立即重新校时</span></button>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <section class="celebration" id="celebration" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="celebrationTitle">
+    <canvas class="celebration-canvas" id="fireworks" aria-hidden="true"></canvas>
+    <div class="celebration-vignette" aria-hidden="true"></div>
+    <div class="celebration-content">
+      <p class="celebration-kicker" id="celebrationKicker">THE NEW YEAR ARRIVES</p>
+      <h2 class="celebration-title" id="celebrationTitle" aria-label="2027 新年快乐">
+        <span class="celebration-year" id="celebrationYear">2027</span>
+        <span class="celebration-words" id="celebrationWords">新年快乐</span>
+      </h2>
+      <p class="celebration-sub" id="celebrationSub">愿新岁清欢，万事胜意</p>
+      <button class="celebration-close" id="celebrationClose" type="button">回到倒计时</button>
+    </div>
+  </section>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true">
+    <span class="toast-mark" aria-hidden="true"></span>
+    <span id="toastText"></span>
+  </div>
+</div>
+
+<noscript>
+  <div class="noscript">请启用 JavaScript 后重新打开本页，倒计时与网络校时才能运行。</div>
+</noscript>
+
+<script>
+(function () {
+  'use strict';
+
+  /* ======================================================================
+     Constants & tiny utilities
+     ====================================================================== */
+
+  const STORAGE_KEY = 'sync-new-year-countdown.v1';
+  const SYNC_INTERVAL = 5 * 60 * 1000;
+  const CELEBRATION_GRACE = 150000;
+  const pad2 = function (n) {
+    return String(Math.max(0, Math.floor(Number(n) || 0))).padStart(2, '0');
+  };
+
+  const clamp = function (value, min, max) {
+    return Math.min(max, Math.max(min, value));
+  };
+
+  const $id = function (id) {
+    return document.getElementById(id);
+  };
+
+  const nowPerf = function () {
+    return performance.now();
+  };
+
+  /* ======================================================================
+     Calendar & timezone helpers
+     ====================================================================== */
+
+  const TIMEZONE_CHOICES = [
+    ['Asia/Shanghai', '北京 / 上海'],
+    ['Asia/Hong_Kong', '香港'],
+    ['Asia/Taipei', '台北'],
+    ['Asia/Tokyo', '东京'],
+    ['Asia/Seoul', '首尔'],
+    ['Asia/Singapore', '新加坡'],
+    ['Asia/Bangkok', '曼谷'],
+    ['Asia/Kolkata', '新德里'],
+    ['Asia/Dubai', '迪拜'],
+    ['Europe/London', '伦敦'],
+    ['Europe/Paris', '巴黎'],
+    ['Europe/Berlin', '柏林'],
+    ['Europe/Moscow', '莫斯科'],
+    ['America/New_York', '纽约'],
+    ['America/Chicago', '芝加哥'],
+    ['America/Denver', '丹佛'],
+    ['America/Los_Angeles', '洛杉矶'],
+    ['America/Sao_Paulo', '圣保罗'],
+    ['Australia/Sydney', '悉尼'],
+    ['Pacific/Auckland', '奥克兰'],
+    ['Pacific/Honolulu', '檀香山'],
+    ['UTC', '协调世界时']
+  ];
+
+  const dtfCache = new Map();
+
+  function getFormatter(timeZone) {
+    if (!dtfCache.has(timeZone)) {
+      dtfCache.set(timeZone, new Intl.DateTimeFormat('en-US', {
+        timeZone: timeZone,
+        calendar: 'gregory',
+        numberingSystem: 'latn',
+        hourCycle: 'h23',
+        year: 'numeric',
+        month: '2-digit',
+        day: '2-digit',
+        hour: '2-digit',
+        minute: '2-digit',
+        second: '2-digit'
+      }));
+    }
+    return dtfCache.get(timeZone);
+  }
+
+  function isValidTimeZone(timeZone) {
+    if (typeof timeZone !== 'string' || !timeZone) return false;
+    try {
+      getFormatter(timeZone);
+      return true;
+    } catch (err) {
+      return false;
+    }
+  }
+
+  function getZonedParts(timestamp, timeZone) {
+    const parts = {};
+    const values = getFormatter(timeZone).formatToParts(new Date(timestamp));
+    for (let i = 0; i < values.length; i += 1) {
+      if (values[i].type !== 'literal') parts[values[i].type] = values[i].value;
+    }
+    let hour = Number(parts.hour);
+    if (hour === 24) hour = 0;
+    return {
+      year: Number(parts.year),
+      month: Number(parts.month),
+      day: Number(parts.day),
+      hour: hour,
+      minute: Number(parts.minute),
+      second: Number(parts.second)
+    };
+  }
+
+  function parseDateString(dateString) {
+    const match = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(dateString || '').trim());
+    if (!match) return null;
+    return { year: Number(match[1]), month: Number(match[2]), day: Number(match[3]) };
+  }
+
+  function parseTimeString(timeString) {
+    const match = /^(\d{1,2}):(\d{2})(?::(\d{2}))?$/.exec(String(timeString || '').trim());
+    if (!match) return null;
+    return {
+      hour: Number(match[1]),
+      minute: Number(match[2]),
+      second: match[3] === undefined ? 0 : Number(match[3])
+    };
+  }
+
+  function normalizeTimeString(timeString) {
+    const parsed = parseTimeString(timeString);
+    if (!parsed) return '';
+    return pad2(parsed.hour) + ':' + pad2(parsed.minute) + ':' + pad2(parsed.second);
+  }
+
+  function assertRealDate(parts) {
+    if (!parts) throw new Error('请输入正确的日期。');
+    if (parts.year < 2000 || parts.year > 2200) throw new Error('日期范围请设在 2000–2200 年之间。');
+    const probe = new Date(Date.UTC(parts.year, parts.month - 1, parts.day, 12, 0, 0));
+    if (
+      probe.getUTCFullYear() !== parts.year ||
+      probe.getUTCMonth() !== parts.month - 1 ||
+      probe.getUTCDate() !== parts.day
+    ) {
+      throw new Error('这一天不存在，请检查日期。');
+    }
+  }
+
+  // Convert a wall-clock date/time in an IANA zone into an epoch timestamp.
+  // The iterative correction handles DST offsets and rejects nonexistent local times.
+  function zonedDateTimeToEpoch(dateString, timeString, timeZone) {
+    const date = parseDateString(dateString);
+    const time = parseTimeString(timeString);
+    if (!date) throw new Error('请输入正确的日期。');
+    if (!time) throw new Error('请输入正确的时间。');
+    if (!isValidTimeZone(timeZone)) throw new Error('请选择有效的时区。');
+    assertRealDate(date);
+    if (time.hour > 23 || time.minute > 59 || time.second > 59) {
+      throw new Error('请检查时间的小时、分钟与秒数。');
+    }
+
+    const desiredAsUTC = Date.UTC(date.year, date.month - 1, date.day, time.hour, time.minute, time.second);
+    let candidate = desiredAsUTC;
+
+    // If the candidate's wall-clock rendering is off by an offset, apply the
+    // inverse of that offset and test again. This converges in one step for
+    // fixed zones and handles DST transitions for named IANA zones.
+    for (let i = 0; i < 5; i += 1) {
+      const seen = getZonedParts(candidate, timeZone);
+      const seenAsUTC = Date.UTC(seen.year, seen.month - 1, seen.day, seen.hour, seen.minute, seen.second);
+      const correction = seenAsUTC - candidate;
+      const next = desiredAsUTC - correction;
+      if (next === candidate) break;
+      candidate = next;
+    }
+
+    const check = getZonedParts(candidate, timeZone);
+    if (
+      check.year !== date.year ||
+      check.month !== date.month ||
+      check.day !== date.day ||
+      check.hour !== time.hour ||
+      check.minute !== time.minute ||
+      check.second !== time.second
+    ) {
+      throw new Error('所选时区在这个时间不存在（夏令时切换可能跳过一刻），请换一个时间。');
+    }
+
+    return candidate;
+  }
+
+  function zoneOffsetMinutes(timestamp, timeZone) {
+    const parts = getZonedParts(timestamp, timeZone);
+    const asUTC = Date.UTC(parts.year, parts.month - 1, parts.day, parts.hour, parts.minute, parts.second);
+    return Math.round((asUTC - Math.floor(timestamp / 1000) * 1000) / 60000);
+  }
+
+  function zoneOffsetLabel(timestamp, timeZone) {
+    const minutes = zoneOffsetMinutes(timestamp, timeZone);
+    const sign = minutes >= 0 ? '+' : '-';
+    const absolute = Math.abs(minutes);
+    const hours = Math.floor(absolute / 60);
+    const mins = absolute % 60;
+    return 'UTC' + sign + hours + (mins ? ':' + pad2(mins) : '');
+  }
+
+  function formatZonedDateTime(timestamp, timeZone) {
+    const parts = getZonedParts(timestamp, timeZone);
+    return (
+      parts.year + '.' + pad2(parts.month) + '.' + pad2(parts.day) + ' ' +
+      pad2(parts.hour) + ':' + pad2(parts.minute) + ':' + pad2(parts.second)
+    );
+  }
+
+  function formatUTCDateTime(timestamp) {
+    const date = new Date(timestamp);
+    return (
+      date.getUTCFullYear() + '-' + pad2(date.getUTCMonth() + 1) + '-' + pad2(date.getUTCDate()) + ' ' +
+      pad2(date.getUTCHours()) + ':' + pad2(date.getUTCMinutes()) + ':' + pad2(date.getUTCSeconds()) + ' UTC'
+    );
+  }
+
+  function formatClockTime(timestamp) {
+    const date = new Date(timestamp);
+    return pad2(date.getHours()) + ':' + pad2(date.getMinutes()) + ':' + pad2(date.getSeconds());
+  }
+
+  function humanizeDuration(milliseconds) {
+    let seconds = Math.max(0, Math.ceil(milliseconds / 1000));
+    if (seconds < 60) return seconds + ' 秒';
+    const days = Math.floor(seconds / 86400);
+    seconds -= days * 86400;
+    const hours = Math.floor(seconds / 3600);
+    seconds -= hours * 3600;
+    const minutes = Math.floor(seconds / 60);
+    seconds -= minutes * 60;
+    if (days > 0) return days + ' 天 ' + hours + ' 小时';
+    if (hours > 0) return hours + ' 小时 ' + minutes + ' 分';
+    return minutes + ' 分 ' + seconds + ' 秒';
+  }
+
+  /* ======================================================================
+     Targets
+     ====================================================================== */
+
+  const PRESETS = {
+    newyear: {
+      key: 'newyear',
+      name: '2027 元旦',
+      shortName: '元旦',
+      timestamp: Date.parse('2027-01-01T00:00:00+08:00'),
+      tz: 'Asia/Shanghai',
+      era: '新岁启封',
+      celebrateSub: '愿新岁清欢，万事胜意'
+    },
+    spring: {
+      key: 'spring',
+      name: '2027 春节',
+      shortName: '春节',
+      timestamp: Date.parse('2027-02-06T00:00:00+08:00'),
+      tz: 'Asia/Shanghai',
+      era: '丁未羊年 · 新春纳福',
+      celebrateSub: '丁未羊年 · 新春纳福，岁岁安康'
+    }
+  };
+
+  function makePreset(key) {
+    const source = PRESETS[key] || PRESETS.newyear;
+    return {
+      key: source.key,
+      kind: 'preset',
+      name: source.name,
+      shortName: source.shortName,
+      timestamp: source.timestamp,
+      tz: source.tz,
+      era: source.era,
+      celebrateSub: source.celebrateSub
+    };
+  }
+
+  function targetFromCustom(custom) {
+    return {
+      key: 'custom',
+      kind: 'custom',
+      name: custom.name || '自定义时刻',
+      shortName: '自定义',
+      timestamp: custom.timestamp,
+      tz: custom.tz,
+      era: '自定义 · 光阴之约',
+      celebrateSub: '愿此刻如愿，所行皆坦途'
+    };
+  }
+
+  function getTargetYear(target) {
+    return getZonedParts(target.timestamp, target.tz).year;
+  }
+
+  function formatTargetMeta(target) {
+    return {
+      dateTime: formatZonedDateTime(target.timestamp, target.tz),
+      offset: zoneOffsetLabel(target.timestamp, target.tz)
+    };
+  }
+
+  /* ======================================================================
+     Preferences (all localStorage access wrapped in try/catch)
+     ====================================================================== */
+
+  const DEFAULT_PREFS = {
+    activeTarget: 'newyear',
+    custom: null,
+    font: 'condensed',
+    theme: 'gold',
+    muted: false,
+    wake: true
+  };
+
+  function isValidStoredCustom(custom) {
+    if (!custom || typeof custom !== 'object') return false;
+    if (!Number.isFinite(custom.timestamp)) return false;
+    if (typeof custom.name !== 'string') return false;
+    if (!isValidTimeZone(custom.tz)) return false;
+    if (!parseDateString(custom.date)) return false;
+    if (!normalizeTimeString(custom.time)) return false;
+    return custom.timestamp > 946684800000 && custom.timestamp < 7258118400000;
+  }
+
+  function loadPrefs() {
+    const next = Object.assign({}, DEFAULT_PREFS);
+    try {
+      const raw = window.localStorage.getItem(STORAGE_KEY);
+      if (!raw) return next;
+      const data = JSON.parse(raw);
+      if (!data || typeof data !== 'object') return next;
+      if (data.activeTarget === 'newyear' || data.activeTarget === 'spring' || data.activeTarget === 'custom') {
+        next.activeTarget = data.activeTarget;
+      }
+      if (data.font === 'condensed' || data.font === 'wide' || data.font === 'serif') next.font = data.font;
+      if (data.theme === 'gold' || data.theme === 'crimson' || data.theme === 'jade') next.theme = data.theme;
+      if (typeof data.muted === 'boolean') next.muted = data.muted;
+      if (typeof data.wake === 'boolean') next.wake = data.wake;
+      if (isValidStoredCustom(data.custom)) {
+        next.custom = {
+          name: String(data.custom.name).slice(0, 24),
+          date: data.custom.date,
+          time: normalizeTimeString(data.custom.time),
+          tz: data.custom.tz,
+          timestamp: data.custom.timestamp
+        };
+      }
+      if (next.activeTarget === 'custom' && !next.custom) next.activeTarget = 'newyear';
+    } catch (err) {
+      return Object.assign({}, DEFAULT_PREFS);
+    }
+    return next;
+  }
+
+  function savePrefs() {
+    try {
+      window.localStorage.setItem(STORAGE_KEY, JSON.stringify(prefs));
+    } catch (err) {
+      // Private browsing, file:// restrictions or a full quota: the app still works.
+    }
+  }
+
+  /* ======================================================================
+     DOM references & runtime state
+     ====================================================================== */
+
+  const els = {
+    app: $id('app'),
+    stage: $id('stage'),
+    hero: $id('hero'),
+    heroPre: $id('heroPre'),
+    heroTitle: $id('heroTitle'),
+    heroEra: $id('heroEra'),
+    heroDateTime: $id('heroDateTime'),
+    heroTz: $id('heroTz'),
+    countdownWrap: $id('countdownWrap'),
+    countdown: $id('countdown'),
+    days: $id('days'),
+    hours: $id('hours'),
+    minutes: $id('minutes'),
+    seconds: $id('seconds'),
+    syncPill: $id('syncPill'),
+    syncLabel: $id('syncLabel'),
+    syncRtt: $id('syncRtt'),
+    chromeTop: $id('chromeTop'),
+    chromeBottom: $id('chromeBottom'),
+    customChoiceBtn: $id('customChoiceBtn'),
+    settingsBtn: $id('settingsBtn'),
+    soundBtn: $id('soundBtn'),
+    soundLabel: $id('soundLabel'),
+    wakeBtn: $id('wakeBtn'),
+    wakeLabel: $id('wakeLabel'),
+    practiceBtn: $id('practiceBtn'),
+    finalLayer: $id('finalLayer'),
+    finalKicker: $id('finalKicker'),
+    finalLabel: $id('finalLabel'),
+    finalNumber: $id('finalNumber'),
+    finalSub: $id('finalSub'),
+    practiceCancel: $id('practiceCancel'),
+    settingsLayer: $id('settingsLayer'),
+    settingsSheet: $id('settingsSheet'),
+    settingsScrim: $id('settingsScrim'),
+    settingsClose: $id('settingsClose'),
+    customForm: $id('customForm'),
+    customName: $id('customName'),
+    customDate: $id('customDate'),
+    customTime: $id('customTime'),
+    customTz: $id('customTz'),
+    customHint: $id('customHint'),
+    customError: $id('customError'),
+    customSubmit: $id('customSubmit'),
+    soundSwitch: $id('soundSwitch'),
+    wakeSwitch: $id('wakeSwitch'),
+    wakeNote: $id('wakeNote'),
+    syncLayer: $id('syncLayer'),
+    syncSheet: $id('syncSheet'),
+    syncScrim: $id('syncScrim'),
+    syncClose: $id('syncClose'),
+    syncStateIcon: $id('syncStateIcon'),
+    syncStateTitle: $id('syncStateTitle'),
+    syncStateDesc: $id('syncStateDesc'),
+    syncSource: $id('syncSource'),
+    syncOffset: $id('syncOffset'),
+    syncOffsetHint: $id('syncOffsetHint'),
+    syncRttValue: $id('syncRttValue'),
+    syncLast: $id('syncLast'),
+    syncNext: $id('syncNext'),
+    resyncBtn: $id('resyncBtn'),
+    resyncTopBtn: $id('resyncTopBtn'),
+    resyncLabel: $id('resyncLabel'),
+    resyncSpinner: $id('resyncSpinner'),
+    celebration: $id('celebration'),
+    celebrationKicker: $id('celebrationKicker'),
+    celebrationTitle: $id('celebrationTitle'),
+    celebrationYear: $id('celebrationYear'),
+    celebrationWords: $id('celebrationWords'),
+    celebrationSub: $id('celebrationSub'),
+    celebrationClose: $id('celebrationClose'),
+    fireworks: $id('fireworks'),
+    toast: $id('toast'),
+    toastText: $id('toastText'),
+    themeColor: document.querySelector('meta[name="theme-color"]')
+  };
+
+  const targetButtons = Array.from(document.querySelectorAll('[data-target-choice]'));
+  const fontButtons = Array.from(document.querySelectorAll('[data-font-choice]'));
+  const themeButtons = Array.from(document.querySelectorAll('[data-theme-choice]'));
+
+  const state = {
+    chromeOpen: false,
+    activeSheet: null,
+    initialized: false,
+    mainTimer: null,
+    fitRaf: 0,
+    cursorTimer: null,
+    autoHideTimer: null,
+    sheetTicker: null,
+    celebrationAutoTimer: null,
+    toastTimer: null,
+    hidingSheets: new WeakMap(),
+    actualFinal: false,
+    practiceActive: false,
+    practiceEnd: null,
+    actualCelebrated: false,
+    preFinalSyncRequested: false,
+    celebrating: false,
+    celebrationReason: null,
+    lastFinalShown: null,
+    lastDaysLength: null,
+    lastHiddenAt: 0
+  };
+
+  const THEME_META = {
+    gold: '#070604',
+    crimson: '#0b0406',
+    jade: '#02100d'
+  };
+
+  const FONT_SPECS = {
+    condensed: '600 100px "Barlow Condensed"',
+    wide: '500 100px "Unbounded"',
+    serif: '600 100px "Playfair Display"'
+  };
+
+  const FONT_LABELS = {
+    condensed: '窄高',
+    wide: '宽体',
+    serif: '衬线'
+  };
+
+  let prefs = loadPrefs();
+  let activeTarget = makePreset('newyear');
+
+  /* ======================================================================
+     Clock driver
+     ====================================================================== */
+
+  const clock = {
+    anchorEpoch: Date.now(),
+    anchorPerf: nowPerf(),
+    source: 'local',
+    sourceName: '本机时钟',
+    offsetMs: null,
+    rttMs: null,
+    lastSyncAt: null
+  };
+
+  function clockNow() {
+    return clock.anchorEpoch + (nowPerf() - clock.anchorPerf);
+  }
+
+  function anchorLocalClock() {
+    clock.anchorEpoch = Date.now();
+    clock.anchorPerf = nowPerf();
+    clock.source = 'local';
+    clock.sourceName = '本机时钟';
+    clock.offsetMs = null;
+    clock.rttMs = null;
+    clock.lastSyncAt = null;
+  }
+
+  const sync = {
+    status: 'syncing',
+    source: null,
+    offsetMs: null,
+    rttMs: null,
+    lastSyncAt: null,
+    lastAttemptAt: null,
+    inFlight: null,
+    error: null
+  };
+
+  /* ======================================================================
+     Network time sync
+     ====================================================================== */
+
+  const TIME_SOURCES = [
+    {
+      name: 'timeapi.io',
+      url: 'https://timeapi.io/api/time/current/zone?timeZone=UTC',
+      parse: function (data) {
+        if (
+          data &&
+          Number.isFinite(Number(data.year)) &&
+          Number.isFinite(Number(data.month)) &&
+          Number.isFinite(Number(data.day)) &&
+          Number.isFinite(Number(data.hour)) &&
+          Number.isFinite(Number(data.minute)) &&
+          Number.isFinite(Number(data.seconds))
+        ) {
+          return Date.UTC(
+            Number(data.year),
+            Number(data.month) - 1,
+            Number(data.day),
+            Number(data.hour),
+            Number(data.minute),
+            Number(data.seconds),
+            Number(data.milliSeconds) || 0
+          );
+        }
+        if (data && typeof data.dateTime === 'string') {
+          const raw = data.dateTime;
+          const parsed = /(?:Z|[+-]\d\d:\d\d)$/.test(raw) ? Date.parse(raw) : Date.parse(raw + 'Z');
+          if (Number.isFinite(parsed)) return parsed;
+        }
+        throw new Error('返回格式无法识别');
+      }
+    },
+    {
+      name: 'worldtimeapi.org',
+      url: 'https://worldtimeapi.org/api/timezone/Etc/UTC',
+      parse: function (data) {
+        if (data && typeof data.unixtime === 'number') {
+          let milliseconds = data.unixtime * 1000;
+          if (typeof data.datetime === 'string') {
+            const fractional = /\.(\d+)/.exec(data.datetime);
+            if (fractional) milliseconds += Math.round(parseFloat('0.' + fractional[1]) * 1000);
+          }
+          return milliseconds;
+        }
+        if (data && typeof data.datetime === 'string') {
+          const parsed = Date.parse(data.datetime);
+          if (Number.isFinite(parsed)) return parsed;
+        }
+        throw new Error('返回格式无法识别');
+      }
+    }
+  ];
+
+  function syncErrorText(error) {
+    if (!error) return '网络错误';
+    if (error.name === 'AbortError') return '请求超时';
+    return error.message || '网络错误';
+  }
+
+  // t0 / t1 surround the request. The midpoint is the estimated instant at which
+  // the server's timestamp was produced; subtracting it removes the network delay
+  // from the device-clock offset. The returned anchor then lets performance.now()
+  // drive every later tick without touching the wall clock again.
+  async function fetchFromSource(source) {
+    const p0 = nowPerf();
+    const w0 = Date.now();
+    const controller = new AbortController();
+    const timeoutId = setTimeout(function () { controller.abort(); }, 5000);
+    let response;
+    let data;
+    try {
+      response = await fetch(source.url, {
+        method: 'GET',
+        mode: 'cors',
+        cache: 'no-store',
+        credentials: 'omit',
+        referrerPolicy: 'no-referrer',
+        headers: { Accept: 'application/json' },
+        signal: controller.signal
+      });
+      if (!response.ok) throw new Error('HTTP ' + response.status);
+      data = await response.json();
+    } finally {
+      clearTimeout(timeoutId);
+    }
+    const p1 = nowPerf();
+    const w1 = Date.now();
+    const serverTime = source.parse(data);
+    if (!Number.isFinite(serverTime) || serverTime < 946684800000 || serverTime > 4102444800000) {
+      throw new Error('服务器时间无效');
+    }
+    const rtt = p1 - p0;
+    const localMidpoint = (w0 + w1) / 2;
+    return {
+      source: source.name,
+      serverTime: serverTime,
+      rtt: rtt,
+      offset: serverTime - localMidpoint,
+      anchorPerf: (p0 + p1) / 2,
+      completedAt: Date.now()
+    };
+  }
+
+  function applyNetworkSync(result) {
+    clock.anchorEpoch = result.serverTime;
+    clock.anchorPerf = result.anchorPerf;
+    clock.source = 'network';
+    clock.sourceName = result.source;
+    clock.offsetMs = result.offset;
+    clock.rttMs = result.rtt;
+    clock.lastSyncAt = result.completedAt;
+    sync.source = result.source;
+    sync.offsetMs = result.offset;
+    sync.rttMs = result.rtt;
+    sync.lastSyncAt = result.completedAt;
+  }
+
+  async function syncNow(options) {
+    const opts = options || {};
+    if (sync.inFlight) return sync.inFlight;
+    if (document.visibilityState === 'hidden' && opts.manual) {
+      // A manual click cannot happen while hidden; this guard is for parked timers.
+      return null;
+    }
+
+    sync.lastAttemptAt = Date.now();
+    sync.status = 'syncing';
+    sync.error = null;
+    updateSyncUI();
+
+    const run = (async function () {
+      const failures = [];
+      for (let i = 0; i < TIME_SOURCES.length; i += 1) {
+        const source = TIME_SOURCES[i];
+        try {
+          return await fetchFromSource(source);
+        } catch (err) {
+          failures.push(source.name + '：' + syncErrorText(err));
+        }
+      }
+      const failure = new Error(failures.join(' · '));
+      failure.failures = failures;
+      throw failure;
+    })();
+
+    sync.inFlight = run;
+
+    try {
+      const result = await run;
+      applyNetworkSync(result);
+      sync.status = 'synced';
+      sync.error = null;
+      updateSyncUI();
+      renderClock();
+      if (opts.manual) {
+        showToast('校时完成 · ' + result.source + ' · 偏差 ' + formatOffsetValue(result.offset));
+      }
+      return result;
+    } catch (err) {
+      sync.error = syncErrorText(err);
+      if (clock.source === 'network') {
+        sync.status = 'cached';
+        sync.source = clock.sourceName;
+        sync.offsetMs = clock.offsetMs;
+        sync.rttMs = clock.rttMs;
+        sync.lastSyncAt = clock.lastSyncAt;
+      } else {
+        anchorLocalClock();
+        sync.status = 'local';
+        sync.source = null;
+        sync.offsetMs = null;
+        sync.rttMs = null;
+        sync.lastSyncAt = null;
+      }
+      updateSyncUI();
+      renderClock();
+      if (opts.manual || opts.initial) {
+        showToast(clock.source === 'network'
+          ? '本次校时未成功，继续沿用上次校时结果'
+          : '网络授时暂不可用，已使用本机时钟');
+      }
+      return null;
+    } finally {
+      sync.inFlight = null;
+      updateSyncUI();
+      if (state.activeSheet === els.syncLayer) renderSyncSheet();
+    }
+  }
+
+  function formatOffsetValue(value) {
+    if (!Number.isFinite(value)) return '—';
+    const sign = value > 0 ? '+' : (value < 0 ? '−' : '');
+    return sign + Math.abs(value).toFixed(1) + ' ms';
+  }
+
+  function setSyncCopy() {
+    if (sync.inFlight || sync.status === 'syncing') {
+      return {
+        state: 'syncing',
+        label: '校时中',
+        title: '正在校准网络时间',
+        desc: '正在请求 timeapi.io，失败时会自动切换到备用授时源。'
+      };
+    }
+    if (sync.status === 'synced') {
+      return {
+        state: 'synced',
+        label: '已同步',
+        title: '已与网络时间同步',
+        desc: '已按往返中点校准，当前由 performance.now() 单调时钟驱动走时。'
+      };
+    }
+    if (sync.status === 'cached') {
+      return {
+        state: 'cached',
+        label: '沿用校时',
+        title: '沿用上次校时结果',
+        desc: navigator.onLine
+          ? '本次复核未成功，倒计时仍由单调时钟驱动；稍后会自动再试。'
+          : '当前网络不可用，倒计时继续沿用上次校准，不受网络中断影响。'
+      };
+    }
+    return {
+      state: 'local',
+      label: '本机时钟',
+      title: '正在使用本机时钟',
+      desc: navigator.onLine
+        ? '尚未取得网络时间，联网后会自动重新校时。'
+        : '当前网络不可用，先使用本机时钟；网络恢复后会自动重新校时。'
+    };
+  }
+
+  function updateSyncUI() {
+    const copy = setSyncCopy();
+    const network = clock.source === 'network';
+    const rttText = network && Number.isFinite(clock.rttMs)
+      ? Math.max(0, clock.rttMs).toFixed(1) + ' ms'
+      : (copy.state === 'syncing' ? '···' : 'LOCAL');
+
+    els.syncPill.dataset.state = copy.state;
+    els.syncLabel.textContent = copy.label;
+    els.syncRtt.textContent = copy.state === 'synced' || copy.state === 'cached' ? rttText : (copy.state === 'syncing' ? '···' : 'LOCAL');
+    const aria = copy.label + (network && Number.isFinite(clock.rttMs) ? '，往返延迟 ' + Math.round(clock.rttMs) + ' 毫秒' : '') + '。点击查看时间同步详情';
+    els.syncPill.setAttribute('aria-label', '时间同步状态：' + aria);
+    els.syncPill.title = '时间同步' + (network && sync.source ? ' · ' + sync.source : '');
+    renderSyncSheet();
+  }
+
+  function renderSyncSheet() {
+    if (!els.syncStateTitle) return;
+    const copy = setSyncCopy();
+    const network = clock.source === 'network';
+    const offset = network && Number.isFinite(clock.offsetMs) ? clock.offsetMs : null;
+    const rtt = network && Number.isFinite(clock.rttMs) ? clock.rttMs : null;
+
+    els.syncStateIcon.dataset.state = copy.state;
+    els.syncStateTitle.textContent = copy.title;
+    els.syncStateDesc.textContent = copy.desc;
+    els.syncSource.textContent = network ? (sync.source || clock.sourceName || '网络授时') : '本机时钟';
+    els.syncOffset.textContent = offset === null ? '—' : formatOffsetValue(offset);
+    if (offset === null) {
+      els.syncOffsetHint.textContent = '网络时间 − 本机时间';
+    } else if (Math.abs(offset) < 1) {
+      els.syncOffsetHint.textContent = '网络时间 − 本机时间 · 基本一致';
+    } else {
+      els.syncOffsetHint.textContent = '网络时间 − 本机时间 · 本机' + (offset > 0 ? '慢' : '快') + '约 ' + Math.round(Math.abs(offset)) + ' ms';
+    }
+    els.syncRttValue.textContent = rtt === null ? '—' : Math.max(0, rtt).toFixed(1) + ' ms';
+    els.syncLast.textContent = clock.lastSyncAt ? formatClockTime(clock.lastSyncAt) : '—';
+
+    if (sync.inFlight) {
+      els.syncNext.textContent = '本次校时完成后重新计时';
+    } else if (!sync.lastAttemptAt) {
+      els.syncNext.textContent = '即将';
+    } else if (!navigator.onLine) {
+      els.syncNext.textContent = '网络恢复后';
+    } else {
+      const remaining = sync.lastAttemptAt + SYNC_INTERVAL - Date.now();
+      if (remaining <= 0) {
+        els.syncNext.textContent = '即将自动校时';
+      } else {
+        const totalSeconds = Math.ceil(remaining / 1000);
+        const minutes = Math.floor(totalSeconds / 60);
+        const seconds = totalSeconds % 60;
+        els.syncNext.textContent = minutes + ' 分 ' + pad2(seconds) + ' 秒后';
+      }
+    }
+
+    const busy = Boolean(sync.inFlight);
+    els.resyncBtn.disabled = busy;
+    els.resyncBtn.setAttribute('aria-busy', busy ? 'true' : 'false');
+    if (els.resyncTopBtn) {
+      els.resyncTopBtn.disabled = busy;
+      els.resyncTopBtn.classList.toggle('is-loading', busy);
+      els.resyncTopBtn.setAttribute('aria-busy', busy ? 'true' : 'false');
+    }
+    if (els.resyncLabel) els.resyncLabel.textContent = busy ? '正在校时…' : '立即重新校时';
+    if (els.resyncSpinner) els.resyncSpinner.hidden = !busy;
+  }
+
+  function startSyncSheetTicker() {
+    stopSyncSheetTicker();
+    state.sheetTicker = setInterval(function () {
+      if (state.activeSheet === els.syncLayer) renderSyncSheet();
+    }, 1000);
+  }
+
+  function stopSyncSheetTicker() {
+    if (state.sheetTicker) {
+      clearInterval(state.sheetTicker);
+      state.sheetTicker = null;
+    }
+  }
+
+  /* ======================================================================
+     Audio (fully synthesized, unlocked by a user gesture)
+     ====================================================================== */
+
+  const audioState = {
+    ctx: null,
+    output: null,
+    compressor: null,
+    noise: null,
+    supported: !!(window.AudioContext || window.webkitAudioContext)
+  };
+
+  function ensureAudio() {
+    if (!audioState.supported) return null;
+    try {
+      if (!audioState.ctx) {
+        const AudioCtor = window.AudioContext || window.webkitAudioContext;
+        const ctx = new AudioCtor();
+        const output = ctx.createGain();
+        output.gain.value = prefs.muted ? 0 : 0.82;
+        const compressor = ctx.createDynamicsCompressor();
+        compressor.threshold.value = -16;
+        compressor.knee.value = 16;
+        compressor.ratio.value = 4;
+        compressor.attack.value = 0.003;
+        compressor.release.value = 0.3;
+        output.connect(compressor);
+        compressor.connect(ctx.destination);
+
+        const length = Math.floor(ctx.sampleRate * 0.06);
+        const noise = ctx.createBuffer(1, Math.max(1, length), ctx.sampleRate);
+        const channel = noise.getChannelData(0);
+        for (let i = 0; i < channel.length; i += 1) {
+          channel[i] = Math.random() * 2 - 1;
+        }
+
+        audioState.ctx = ctx;
+        audioState.output = output;
+        audioState.compressor = compressor;
+        audioState.noise = noise;
+      }
+      if (audioState.ctx.state !== 'running') {
+        const resumed = audioState.ctx.resume();
+        if (resumed && typeof resumed.catch === 'function') resumed.catch(function () {});
+      }
+      if (audioState.output) {
+        audioState.output.gain.setTargetAtTime(prefs.muted ? 0 : 0.82, audioState.ctx.currentTime, 0.015);
+      }
+      return audioState.ctx;
+    } catch (err) {
+      audioState.supported = false;
+      return null;
+    }
+  }
+
+  function liveAudio() {
+    if (prefs.muted || !audioState.ctx || audioState.ctx.state !== 'running') return null;
+    return audioState.ctx;
+  }
+
+  function playTick() {
+    const ctx = liveAudio();
+    if (!ctx || !audioState.output) return;
+    const t = ctx.currentTime + 0.004;
+
+    try {
+      const osc = ctx.createOscillator();
+      const gain = ctx.createGain();
+      osc.type = 'triangle';
+      osc.frequency.setValueAtTime(1240, t);
+      osc.frequency.exponentialRampToValueAtTime(680, t + 0.055);
+      gain.gain.setValueAtTime(0.0001, t);
+      gain.gain.exponentialRampToValueAtTime(0.16, t + 0.004);
+      gain.gain.exponentialRampToValueAtTime(0.0001, t + 0.12);
+      osc.connect(gain);
+      gain.connect(audioState.output);
+      osc.start(t);
+      osc.stop(t + 0.15);
+
+      if (audioState.noise) {
+        const noise = ctx.createBufferSource();
+        noise.buffer = audioState.noise;
+        const highpass = ctx.createBiquadFilter();
+        highpass.type = 'highpass';
+        highpass.frequency.value = 1900;
+        const noiseGain = ctx.createGain();
+        noiseGain.gain.setValueAtTime(0.075, t);
+        noiseGain.gain.exponentialRampToValueAtTime(0.0001, t + 0.025);
+        noise.connect(highpass);
+        highpass.connect(noiseGain);
+        noiseGain.connect(audioState.output);
+        noise.start(t);
+        noise.stop(t + 0.04);
+      }
+    } catch (err) {
+      // Audio is an enhancement; never let it break the countdown.
+    }
+  }
+
+  function playBell() {
+    if (prefs.muted) return;
+    let ctx = audioState.ctx;
+    if (!ctx) {
+      // A page loaded into the last ten seconds may have no unlock gesture yet.
+      // Try once, but never create unexpected sound when muted.
+      ctx = ensureAudio();
+    }
+    if (!ctx) return;
+    const live = liveAudio();
+    if (!live) return;
+
+    const start = live.currentTime + 0.04;
+    const chord = [
+      { frequency: 130.81, gain: 0.080, decay: 4.6 },
+      { frequency: 196.00, gain: 0.062, decay: 3.9 },
+      { frequency: 261.63, gain: 0.060, decay: 3.5 },
+      { frequency: 329.63, gain: 0.048, decay: 3.0 },
+      { frequency: 392.00, gain: 0.042, decay: 2.7 },
+      { frequency: 587.33, gain: 0.028, decay: 2.1 }
+    ];
+    const partials = [
+      { ratio: 1, amp: 1, decayFactor: 1 },
+      { ratio: 2.004, amp: 0.24, decayFactor: 0.55 },
+      { ratio: 3.008, amp: 0.095, decayFactor: 0.38 }
+    ];
+
+    try {
+      chord.forEach(function (note, noteIndex) {
+        partials.forEach(function (partial, partialIndex) {
+          const osc = live.createOscillator();
+          const gain = live.createGain();
+          const begin = start + noteIndex * 0.028 + partialIndex * 0.003;
+          const peak = note.gain * partial.amp;
+          const decay = note.decay * partial.decayFactor;
+          osc.type = 'sine';
+          osc.frequency.value = note.frequency * partial.ratio;
+          gain.gain.setValueAtTime(0.0001, begin);
+          gain.gain.exponentialRampToValueAtTime(Math.max(0.0002, peak), begin + 0.018);
+          gain.gain.exponentialRampToValueAtTime(0.0001, begin + decay);
+          osc.connect(gain);
+          gain.connect(audioState.output);
+          osc.start(begin);
+          osc.stop(begin + decay + 0.08);
+        });
+      });
+
+      const shimmer = live.createOscillator();
+      const shimmerGain = live.createGain();
+      shimmer.type = 'sine';
+      shimmer.frequency.value = 1046.5;
+      shimmerGain.gain.setValueAtTime(0.0001, start + 0.2);
+      shimmerGain.gain.exponentialRampToValueAtTime(0.012, start + 0.24);
+      shimmerGain.gain.exponentialRampToValueAtTime(0.0001, start + 1.9);
+      shimmer.connect(shimmerGain);
+      shimmerGain.connect(audioState.output);
+      shimmer.start(start + 0.2);
+      shimmer.stop(start + 2);
+    } catch (err) {
+      // Keep the visual celebration even if the audio graph refuses to start.
+    }
+  }
+
+  function updateSoundUI() {
+    const on = !prefs.muted;
+    els.soundBtn.classList.toggle('is-on', on);
+    els.soundBtn.setAttribute('aria-pressed', String(on));
+    els.soundBtn.setAttribute('aria-label', on ? '提示音：开。点击静音' : '提示音：关。点击开启');
+    els.soundBtn.title = on ? '静音' : '开启提示音';
+    els.soundLabel.textContent = on ? '声音' : '静音';
+    els.soundSwitch.setAttribute('aria-checked', String(on));
+    els.soundSwitch.setAttribute('aria-label', on ? '跨年提示音：开' : '跨年提示音：关');
+  }
+
+  function setMuted(value, options) {
+    const opts = options || {};
+    const next = Boolean(value);
+    if (prefs.muted === next) {
+      updateSoundUI();
+      return;
+    }
+    prefs.muted = next;
+    if (!prefs.muted) ensureAudio();
+    if (audioState.ctx && audioState.output) {
+      audioState.output.gain.cancelScheduledValues(audioState.ctx.currentTime);
+      audioState.output.gain.setTargetAtTime(prefs.muted ? 0 : 0.82, audioState.ctx.currentTime, 0.015);
+    }
+    if (opts.persist !== false) savePrefs();
+    updateSoundUI();
+  }
+
+  /* ======================================================================
+     Screen Wake Lock (with graceful fallback)
+     ====================================================================== */
+
+  const wakeKeeper = {
+    supported: !!(navigator.wakeLock && typeof navigator.wakeLock.request === 'function'),
+    sentinel: null,
+    pref: prefs.wake,
+    pending: false,
+
+    async acquire(explicit) {
+      if (!this.supported) {
+        if (explicit) {
+          showToast('此浏览器不支持屏幕常亮。iPhone 可以在系统设置中调高「自动锁定」时间。');
+        }
+        updateWakeUI();
+        return false;
+      }
+      if (this.sentinel) return true;
+      if (this.pending) return false;
+      if (document.visibilityState !== 'visible') {
+        if (explicit) showToast('请先回到倒计时页面，再开启屏幕常亮。');
+        return false;
+      }
+      this.pending = true;
+      try {
+        const sentinel = await navigator.wakeLock.request('screen');
+        this.sentinel = sentinel;
+        const self = this;
+        sentinel.addEventListener('release', function () {
+          if (self.sentinel !== sentinel) return;
+          self.sentinel = null;
+          if (self.pref && document.visibilityState === 'visible') {
+            self.pref = false;
+            prefs.wake = false;
+            savePrefs();
+            showToast('屏幕常亮已被系统关闭，可再次手动开启。');
+          }
+          updateWakeUI();
+        });
+        this.pref = true;
+        updateWakeUI();
+        return true;
+      } catch (err) {
+        if (explicit) {
+          this.pref = false;
+          prefs.wake = false;
+          savePrefs();
+          showToast('无法开启屏幕常亮，请确认页面在前台，或调高系统自动锁定时间。');
+        }
+        updateWakeUI();
+        return false;
+      } finally {
+        this.pending = false;
+        updateWakeUI();
+      }
+    },
+
+    async release() {
+      const sentinel = this.sentinel;
+      this.sentinel = null;
+      if (sentinel) {
+        try {
+          await sentinel.release();
+        } catch (err) {
+          // The browser may have released it already.
+        }
+      }
+      updateWakeUI();
+    },
+
+    async toggle() {
+      if (!this.supported) {
+        showToast('此浏览器不支持屏幕常亮。iPhone 可以在系统设置中调高「自动锁定」时间。');
+        updateWakeUI();
+        return;
+      }
+      if (this.sentinel) {
+        this.pref = false;
+        prefs.wake = false;
+        savePrefs();
+        await this.release();
+        showToast('屏幕常亮已关闭');
+        updateWakeUI();
+        return;
+      }
+      this.pref = true;
+      prefs.wake = true;
+      savePrefs();
+      const ok = await this.acquire(true);
+      if (!ok) {
+        this.pref = false;
+        prefs.wake = false;
+        savePrefs();
+      }
+      updateWakeUI();
+    }
+  };
+
+  function updateWakeUI() {
+    const active = Boolean(wakeKeeper.sentinel);
+    const unavailable = !wakeKeeper.supported;
+    els.wakeBtn.classList.toggle('is-on', active);
+    els.wakeBtn.classList.toggle('is-unavailable', unavailable);
+    els.wakeBtn.setAttribute('aria-pressed', String(active));
+    els.wakeBtn.setAttribute('aria-label', unavailable
+      ? '屏幕常亮在此浏览器不可用'
+      : (active ? '屏幕常亮：开。点击关闭' : '屏幕常亮：关。点击开启'));
+    els.wakeBtn.title = unavailable
+      ? '此浏览器不支持屏幕常亮'
+      : (active ? '屏幕常亮已开启' : '开启屏幕常亮');
+    els.wakeLabel.textContent = '常亮';
+    els.wakeSwitch.classList.toggle('is-unavailable', unavailable);
+    els.wakeSwitch.setAttribute('aria-checked', String(active));
+    els.wakeSwitch.setAttribute('aria-label', active ? '屏幕常亮：开' : '屏幕常亮：关');
+
+    if (unavailable) {
+      els.wakeNote.textContent = '此浏览器不支持 Screen Wake Lock；iPhone 请调高「自动锁定」时间。';
+    } else if (active) {
+      els.wakeNote.textContent = '已开启，横屏桌摆时会尽力阻止屏幕自动变暗。';
+    } else if (wakeKeeper.pref) {
+      els.wakeNote.textContent = '已记录偏好，轻点「常亮」或再次进入页面时会重新请求。';
+    } else {
+      els.wakeNote.textContent = '使用 Screen Wake Lock，让横屏桌摆不自动熄屏。';
+    }
+  }
+
+  /* ======================================================================
+     Fireworks (full-viewport canvas, theme-aware)
+     ====================================================================== */
+
+  const FIREWORK_PALETTES = {
+    gold: ['#ffe7b0', '#ffcf77', '#ffb347', '#fff6e2', '#e2a13e'],
+    crimson: ['#ffd1c7', '#ff8a8f', '#ff4f5e', '#ffbe8f', '#ffefd8'],
+    jade: ['#d7fff5', '#8bf2d8', '#44c9ab', '#b4e8ff', '#ffe3a6']
+  };
+
+  const Fireworks = (function () {
+    const canvas = els.fireworks;
+    const ctx = canvas.getContext('2d');
+    let width = 0;
+    let height = 0;
+    let dpr = 1;
+    let rafId = 0;
+    let running = false;
+    let lastFrame = 0;
+    let elapsed = 0;
+    let particles = [];
+    let rockets = [];
+    let pending = [];
+    let palette = FIREWORK_PALETTES.gold;
+    let reduced = false;
+    let maxParticles = 900;
+
+    function random(min, max) {
+      return min + Math.random() * (max - min);
+    }
+
+    function pickColor() {
+      return palette[Math.floor(Math.random() * palette.length)];
+    }
+
+    function resize() {
+      width = window.innerWidth;
+      height = window.innerHeight;
+      dpr = Math.min(window.devicePixelRatio || 1, 2);
+      canvas.width = Math.max(1, Math.round(width * dpr));
+      canvas.height = Math.max(1, Math.round(height * dpr));
+      canvas.style.width = width + 'px';
+      canvas.style.height = height + 'px';
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    }
+
+    function addParticle(x, y, vx, vy, life, size, color, gravity, drag, sparkle) {
+      if (particles.length >= maxParticles) return;
+      particles.push({
+        x: x,
+        y: y,
+        px: x,
+        py: y,
+        vx: vx,
+        vy: vy,
+        life: life,
+        maxLife: life,
+        size: size,
+        color: color,
+        gravity: gravity,
+        drag: drag,
+        sparkle: sparkle
+      });
+    }
+
+    function burst(x, y, options) {
+      const count = options.count || 68;
+      const power = options.power || Math.min(width, height) * 0.72;
+      const type = options.type || 'chrysanthemum';
+      const baseColor = options.color || pickColor();
+      const secondary = options.color2 || pickColor();
+
+      for (let i = 0; i < count; i += 1) {
+        const angle = random(0, Math.PI * 2);
+        let speed;
+        if (type === 'ring') {
+          speed = power * random(0.82, 1);
+        } else if (type === 'willow') {
+          speed = power * random(0.22, 0.72);
+        } else {
+          speed = power * random(0.16, 1);
+        }
+        const life = (type === 'willow' ? random(2.2, 3.6) : random(1.15, 2.55));
+        const gravity = type === 'willow' ? 118 : 52;
+        const drag = type === 'willow' ? 0.988 : 0.984;
+        const color = Math.random() < 0.7 ? baseColor : secondary;
+        addParticle(
+          x,
+          y,
+          Math.cos(angle) * speed * random(0.82, 1.04),
+          Math.sin(angle) * speed * random(0.82, 1.04) + (type === 'willow' ? -18 : -5),
+          life,
+          random(0.8, 2.2),
+          color,
+          gravity,
+          drag,
+          Math.random() < 0.2
+        );
+      }
+
+      if (type === 'chrysanthemum') {
+        for (let i = 0; i < Math.floor(count * 0.18); i += 1) {
+          const angle = random(0, Math.PI * 2);
+          addParticle(
+            x + Math.cos(angle) * 10,
+            y + Math.sin(angle) * 10,
+            Math.cos(angle) * power * random(0.2, 0.7),
+            Math.sin(angle) * power * random(0.2, 0.7),
+            random(0.6, 1.2),
+            random(0.5, 1.2),
+            secondary,
+            35,
+            0.98,
+            true
+          );
+        }
+      }
+    }
+
+    function scheduleRocket(at, burstType) {
+      pending.push({
+        at: at,
+        kind: 'rocket',
+        xRatio: random(0.12, 0.88),
+        targetYRatio: random(0.18, 0.46),
+        driftRatio: random(-0.1, 0.1),
+        duration: random(0.62, 0.98),
+        color: pickColor(),
+        color2: pickColor(),
+        type: burstType || (Math.random() < 0.18 ? 'ring' : (Math.random() < 0.2 ? 'willow' : 'chrysanthemum'))
+      });
+    }
+
+    function startScene() {
+      pending = [];
+      const sceneCount = reduced ? 2 : 11;
+      pending.push({
+        at: 0.04,
+        kind: 'burst',
+        xRatio: 0.5,
+        yRatio: 0.38,
+        count: reduced ? 32 : 92,
+        power: reduced ? 120 : Math.min(width, height) * 0.86,
+        type: 'chrysanthemum'
+      });
+      for (let i = 0; i < sceneCount; i += 1) {
+        const at = 0.3 + i * (reduced ? 1.5 : 0.52) + random(0, 0.18);
+        scheduleRocket(at);
+      }
+      pending.sort(function (a, b) { return a.at - b.at; });
+    }
+
+    function spawnRocket(entry) {
+      rockets.push({
+        sx: entry.xRatio * width,
+        sy: height + 18,
+        tx: (entry.xRatio + entry.driftRatio) * width,
+        ty: entry.targetYRatio * height,
+        x: entry.xRatio * width,
+        y: height + 18,
+        t: 0,
+        duration: entry.duration,
+        color: entry.color,
+        color2: entry.color2,
+        type: entry.type,
+        age: 0
+      });
+    }
+
+    function frame(time) {
+      if (!running) return;
+      const delta = Math.min(0.05, Math.max(0.001, (time - lastFrame) / 1000));
+      lastFrame = time;
+      elapsed += delta;
+
+      while (pending.length && pending[0].at <= elapsed) {
+        const entry = pending.shift();
+        if (entry.kind === 'rocket') {
+          spawnRocket(entry);
+        } else {
+          burst(entry.xRatio * width, entry.yRatio * height, {
+            count: entry.count,
+            power: entry.power,
+            type: entry.type,
+            color: pickColor(),
+            color2: pickColor()
+          });
+        }
+      }
+
+      // rockets
+      for (let i = rockets.length - 1; i >= 0; i -= 1) {
+        const rocket = rockets[i];
+        rocket.t += delta;
+        const k = Math.min(1, rocket.t / rocket.duration);
+        rocket.px = rocket.x;
+        rocket.py = rocket.y;
+        rocket.x = rocket.sx + (rocket.tx - rocket.sx) * k;
+        rocket.y = rocket.sy + (rocket.ty - rocket.sy) * (1 - Math.pow(1 - k, 2.3));
+        rocket.age += delta;
+        if (k >= 1) {
+          burst(rocket.tx, rocket.ty, {
+            count: reduced ? 28 : 62 + Math.floor(Math.random() * 26),
+            power: Math.min(width, height) * random(0.46, 0.72),
+            type: rocket.type,
+            color: rocket.color,
+            color2: rocket.color2
+          });
+          rockets.splice(i, 1);
+        }
+      }
+
+      // fade previous trails into transparency
+      ctx.globalAlpha = 1;
+      ctx.globalCompositeOperation = 'destination-out';
+      ctx.fillStyle = 'rgba(0, 0, 0, 0.2)';
+      ctx.fillRect(0, 0, width, height);
+      ctx.globalCompositeOperation = 'lighter';
+
+      // rocket trails
+      for (let i = 0; i < rockets.length; i += 1) {
+        const rocket = rockets[i];
+        ctx.globalAlpha = 0.85;
+        ctx.strokeStyle = '#fff3d2';
+        ctx.lineWidth = 1.3;
+        ctx.beginPath();
+        ctx.moveTo(rocket.px, rocket.py);
+        ctx.lineTo(rocket.x, rocket.y);
+        ctx.stroke();
+        ctx.globalAlpha = 0.9;
+        ctx.fillStyle = '#fff7e7';
+        ctx.beginPath();
+        ctx.arc(rocket.x, rocket.y, 1.4, 0, Math.PI * 2);
+        ctx.fill();
+      }
+
+      // particles
+      for (let i = particles.length - 1; i >= 0; i -= 1) {
+        const particle = particles[i];
+        particle.px = particle.x;
+        particle.py = particle.y;
+        particle.life -= delta;
+        if (particle.life <= 0) {
+          particles.splice(i, 1);
+          continue;
+        }
+        const dragFactor = Math.pow(particle.drag, delta * 60);
+        particle.vx *= dragFactor;
+        particle.vy = particle.vy * dragFactor + particle.gravity * delta;
+        particle.x += particle.vx * delta;
+        particle.y += particle.vy * delta;
+        const ratio = Math.max(0, Math.min(1, particle.life / particle.maxLife));
+        const alpha = Math.min(1, ratio * 1.5);
+        ctx.globalAlpha = alpha;
+        ctx.strokeStyle = particle.color;
+        ctx.lineWidth = particle.size * (0.5 + 0.5 * ratio);
+        ctx.beginPath();
+        ctx.moveTo(particle.px, particle.py);
+        ctx.lineTo(particle.x, particle.y);
+        ctx.stroke();
+        if (particle.sparkle) {
+          ctx.globalAlpha = alpha * 0.75;
+          ctx.fillStyle = '#fff8e7';
+          ctx.fillRect(particle.x - 0.8, particle.y - 0.8, 1.6, 1.6);
+        }
+      }
+
+      ctx.globalAlpha = 1;
+      ctx.globalCompositeOperation = 'source-over';
+
+      if (elapsed > 10 && !pending.length && !rockets.length && !particles.length) {
+        stop(false);
+        return;
+      }
+      rafId = requestAnimationFrame(frame);
+    }
+
+    function start(theme) {
+      stop(true);
+      resize();
+      palette = FIREWORK_PALETTES[theme] || FIREWORK_PALETTES.gold;
+      reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      maxParticles = reduced ? 180 : 950;
+      particles = [];
+      rockets = [];
+      pending = [];
+      elapsed = 0;
+      running = true;
+      startScene();
+      lastFrame = performance.now();
+      rafId = requestAnimationFrame(frame);
+    }
+
+    function stop(clear) {
+      running = false;
+      if (rafId) {
+        cancelAnimationFrame(rafId);
+        rafId = 0;
+      }
+      if (clear) {
+        particles = [];
+        rockets = [];
+        pending = [];
+        elapsed = 0;
+      }
+      if (ctx) {
+        ctx.globalAlpha = 1;
+        ctx.globalCompositeOperation = 'source-over';
+        ctx.clearRect(0, 0, width, height);
+      }
+    }
+
+    window.addEventListener('resize', function () {
+      if (running) {
+        resize();
+      }
+    }, { passive: true });
+
+    return { start: start, stop: stop };
+  })();
+
+  /* ======================================================================
+     Theme & typeface
+     ====================================================================== */
+
+  function applyTheme(theme, persist) {
+    if (!THEME_META[theme]) theme = 'gold';
+    prefs.theme = theme;
+    document.body.dataset.theme = theme;
+    if (els.themeColor) els.themeColor.setAttribute('content', THEME_META[theme]);
+    themeButtons.forEach(function (button) {
+      const active = button.dataset.themeChoice === theme;
+      button.classList.toggle('is-active', active);
+      button.setAttribute('aria-pressed', String(active));
+    });
+    if (persist !== false) savePrefs();
+  }
+
+  function loadCurrentFont() {
+    if (!document.fonts || typeof document.fonts.load !== 'function') return;
+    const spec = FONT_SPECS[prefs.font];
+    if (!spec) return;
+    Promise.resolve(document.fonts.load(spec, '0123456789')).then(function () {
+      requestFit();
+    }).catch(function () {});
+  }
+
+  function applyFont(font, persist) {
+    if (!FONT_SPECS[font]) font = 'condensed';
+    prefs.font = font;
+    document.body.dataset.font = font;
+    fontButtons.forEach(function (button) {
+      const active = button.dataset.fontChoice === font;
+      button.classList.toggle('is-active', active);
+      button.setAttribute('aria-pressed', String(active));
+    });
+    if (persist !== false) savePrefs();
+    loadCurrentFont();
+  }
+
+  function preloadOtherFonts() {
+    if (!document.fonts || typeof document.fonts.load !== 'function') return;
+    Object.keys(FONT_SPECS).forEach(function (key) {
+      const spec = FONT_SPECS[key];
+      if (key !== prefs.font) Promise.resolve(document.fonts.load(spec, '0123456789')).catch(function () {});
+    });
+  }
+
+  /* ======================================================================
+     Hero, target and countdown rendering
+     ====================================================================== */
+
+  function resolveActiveTarget() {
+    if (prefs.activeTarget === 'spring') return makePreset('spring');
+    if (prefs.activeTarget === 'custom' && prefs.custom) return targetFromCustom(prefs.custom);
+    return makePreset('newyear');
+  }
+
+  function updateTargetUI() {
+    targetButtons.forEach(function (button) {
+      const active = button.dataset.targetChoice === activeTarget.key;
+      button.classList.toggle('is-active', active);
+      button.setAttribute('aria-pressed', String(active));
+    });
+    const customActive = activeTarget.key === 'custom';
+    els.customChoiceBtn.classList.toggle('is-active', customActive);
+    els.customChoiceBtn.setAttribute('aria-pressed', String(customActive));
+    els.customChoiceBtn.title = prefs.custom
+      ? '自定义：' + prefs.custom.name
+      : '设置自定义日期、时间与时区';
+  }
+
+  function updateHeroCopy() {
+    els.heroPre.textContent = '距离';
+    els.heroTitle.textContent = activeTarget.name;
+    els.heroTitle.title = activeTarget.name;
+    els.heroEra.textContent = activeTarget.era;
+    const meta = formatTargetMeta(activeTarget);
+    els.heroDateTime.textContent = meta.dateTime;
+    els.heroTz.textContent = meta.offset;
+    document.title = '距离 ' + activeTarget.name + ' · 新年倒计时';
+  }
+
+  function setDigits(idElement, text) {
+    if (idElement.textContent !== text) idElement.textContent = text;
+  }
+
+  function updateNormalCountdown(remaining) {
+    const totalSeconds = Math.max(0, Math.ceil(remaining / 1000));
+    const days = Math.floor(totalSeconds / 86400);
+    const hours = Math.floor((totalSeconds % 86400) / 3600);
+    const minutes = Math.floor((totalSeconds % 3600) / 60);
+    const seconds = totalSeconds % 60;
+    const dayText = pad2(days);
+
+    setDigits(els.days, dayText);
+    setDigits(els.hours, pad2(hours));
+    setDigits(els.minutes, pad2(minutes));
+    setDigits(els.seconds, pad2(seconds));
+
+    const label = '距离' + activeTarget.name + '还有' +
+      (days ? days + '天' : '') + hours + '小时' + minutes + '分' + seconds + '秒';
+    els.countdown.setAttribute('aria-label', label);
+
+    if (state.lastDaysLength !== dayText.length) {
+      state.lastDaysLength = dayText.length;
+      requestFit();
+    }
+  }
+
+  function showArrival() {
+    exitFinalLayer();
+    els.heroPre.textContent = '已抵达';
+    setDigits(els.days, '00');
+    setDigits(els.hours, '00');
+    setDigits(els.minutes, '00');
+    setDigits(els.seconds, '00');
+    els.countdown.setAttribute('aria-label', '已抵达 ' + activeTarget.name);
+    document.title = activeTarget.name + ' · 已抵达';
+    clearMainTimer();
+  }
+
+  function enterFinalLayer(mode) {
+    let changed = false;
+    if (mode === 'practice') {
+      if (!state.practiceActive) {
+        state.practiceActive = true;
+        changed = true;
+      }
+      state.practiceEnd = state.practiceEnd || (clockNow() + 10000);
+      document.body.classList.add('is-final', 'is-practicing');
+      els.finalKicker.textContent = '跨年演练';
+      els.finalLabel.textContent = activeTarget.name;
+      els.finalSub.textContent = '真实倒计时不受影响';
+      els.practiceCancel.hidden = false;
+    } else {
+      if (!state.actualFinal) {
+        state.actualFinal = true;
+        state.practiceActive = false;
+        changed = true;
+        closeChrome();
+      }
+      document.body.classList.add('is-final');
+      document.body.classList.remove('is-practicing');
+      els.finalKicker.textContent = '最后十秒';
+      els.finalLabel.textContent = activeTarget.name;
+      els.finalSub.textContent = '时间即将抵达';
+      els.practiceCancel.hidden = true;
+    }
+
+    if (changed) {
+      state.lastFinalShown = null;
+      closeChrome();
+      if (state.activeSheet) closeSheet(state.activeSheet, false);
+    }
+    els.stage.setAttribute('aria-hidden', 'true');
+    els.finalLayer.setAttribute('aria-hidden', 'false');
+    els.finalLayer.setAttribute('data-mode', mode);
+  }
+
+  function exitFinalLayer() {
+    state.actualFinal = false;
+    state.practiceActive = false;
+    state.lastFinalShown = null;
+    document.body.classList.remove('is-final', 'is-practicing');
+    els.practiceCancel.hidden = true;
+    els.finalLayer.setAttribute('aria-hidden', 'true');
+    els.stage.removeAttribute('aria-hidden');
+    els.finalNumber.classList.remove('beat');
+  }
+
+  function updateFinalNumber(remaining) {
+    const value = Math.max(1, Math.ceil(remaining / 1000));
+    const text = String(value);
+    if (els.finalNumber.textContent !== text) {
+      els.finalNumber.textContent = text;
+      els.finalNumber.classList.remove('beat');
+      // restart the pulse animation for every new second
+      void els.finalNumber.offsetWidth;
+      els.finalNumber.classList.add('beat');
+    }
+    if (state.lastFinalShown !== value) {
+      state.lastFinalShown = value;
+      playTick();
+    }
+  }
+
+  function clearMainTimer() {
+    if (state.mainTimer) {
+      clearTimeout(state.mainTimer);
+      state.mainTimer = null;
+    }
+  }
+
+  function scheduleMain(remaining) {
+    clearMainTimer();
+    const modulo = ((remaining % 1000) + 1000) % 1000;
+    const delay = modulo > 0 ? modulo + 10 : 1000;
+    state.mainTimer = setTimeout(function () {
+      state.mainTimer = null;
+      renderClock();
+    }, Math.max(10, Math.min(1150, delay)));
+  }
+
+  function maybePreFinalSync(remaining) {
+    if (state.preFinalSyncRequested) return;
+    if (remaining <= 30000 && remaining > 10000) {
+      state.preFinalSyncRequested = true;
+      if (clock.source === 'network' && sync.lastAttemptAt && Date.now() - sync.lastAttemptAt < 45000) return;
+      syncNow({ silent: true });
+    }
+  }
+
+  function renderClock() {
+    if (state.celebrating) return;
+    const now = clockNow();
+
+    // A rehearsal always takes priority over the real clock.
+    if (state.practiceEnd !== null) {
+      const practiceRemaining = state.practiceEnd - now;
+      if (practiceRemaining <= 0) {
+        state.practiceEnd = null;
+        state.practiceActive = false;
+        startCelebration('practice');
+        return;
+      }
+      enterFinalLayer('practice');
+      updateFinalNumber(practiceRemaining);
+      scheduleMain(practiceRemaining);
+      return;
+    }
+
+    const remaining = activeTarget.timestamp - now;
+
+    if (remaining <= 0) {
+      if (!state.actualCelebrated) {
+        const lateness = -remaining;
+        if (lateness <= CELEBRATION_GRACE && !document.hidden) {
+          startCelebration('actual');
+          return;
+        }
+        state.actualCelebrated = true;
+      }
+      showArrival();
+      return;
+    }
+
+    if (remaining <= 10000) {
+      enterFinalLayer('actual');
+      updateFinalNumber(remaining);
+      scheduleMain(remaining);
+      return;
+    }
+
+    if (state.actualFinal) exitFinalLayer();
+    state.lastFinalShown = null;
+    updateNormalCountdown(remaining);
+    scheduleMain(remaining);
+    maybePreFinalSync(remaining);
+  }
+
+  function setActiveTarget(target) {
+    if (!target || state.celebrating) return;
+    if (state.practiceEnd !== null) stopPractice(false);
+    activeTarget = target;
+    prefs.activeTarget = target.key;
+    savePrefs();
+    state.actualCelebrated = false;
+    state.actualFinal = false;
+    state.practiceActive = false;
+    state.practiceEnd = null;
+    state.preFinalSyncRequested = false;
+    state.lastFinalShown = null;
+    state.lastDaysLength = null;
+    document.body.classList.remove('is-final', 'is-practicing');
+    els.finalLayer.setAttribute('aria-hidden', 'true');
+    els.stage.removeAttribute('aria-hidden');
+    els.practiceCancel.hidden = true;
+    updateTargetUI();
+    updateHeroCopy();
+    renderClock();
+  }
+
+  function stopPractice(render) {
+    if (state.practiceEnd === null && !state.practiceActive) return;
+    state.practiceEnd = null;
+    state.practiceActive = false;
+    state.lastFinalShown = null;
+    if (state.actualFinal) {
+      // The real final ten seconds will be recomputed by renderClock below.
+    }
+    document.body.classList.remove('is-practicing', 'is-final');
+    els.practiceCancel.hidden = true;
+    els.finalLayer.setAttribute('aria-hidden', 'true');
+    els.stage.removeAttribute('aria-hidden');
+    if (render !== false) renderClock();
+  }
+
+  function startPractice() {
+    if (state.celebrating) return;
+    if (state.actualFinal) {
+      showToast('真实倒计时已经进入最后十秒');
+      return;
+    }
+    if (state.practiceEnd !== null) return;
+    if (state.activeSheet) closeSheet(state.activeSheet, false);
+    closeChrome();
+    ensureAudio();
+    state.practiceEnd = clockNow() + 10000;
+    state.practiceActive = true;
+    state.lastFinalShown = null;
+    renderClock();
+  }
+
+  function cancelPractice() {
+    if (state.practiceEnd === null) return;
+    const wasPractice = state.practiceEnd !== null;
+    state.practiceEnd = null;
+    state.practiceActive = false;
+    state.lastFinalShown = null;
+    document.body.classList.remove('is-practicing', 'is-final');
+    els.practiceCancel.hidden = true;
+    els.finalLayer.setAttribute('aria-hidden', 'true');
+    els.stage.removeAttribute('aria-hidden');
+    if (wasPractice) showToast('已结束演练');
+    renderClock();
+  }
+
+  /* ======================================================================
+     Celebration
+     ====================================================================== */
+
+  function closeChrome() {
+    if (state.autoHideTimer) {
+      clearTimeout(state.autoHideTimer);
+      state.autoHideTimer = null;
+    }
+    state.chromeOpen = false;
+    document.body.classList.remove('chrome-open');
+    els.chromeTop.inert = true;
+    els.chromeBottom.inert = true;
+    els.chromeTop.setAttribute('aria-hidden', 'true');
+    els.chromeBottom.setAttribute('aria-hidden', 'true');
+    if (els.chromeTop.contains(document.activeElement) || els.chromeBottom.contains(document.activeElement)) {
+      if (document.activeElement && typeof document.activeElement.blur === 'function') document.activeElement.blur();
+    }
+  }
+
+  function startCelebration(reason) {
+    if (state.celebrating) return;
+    const isPractice = reason === 'practice';
+    const year = getTargetYear(activeTarget);
+
+    if (isPractice) {
+      if (clockNow() >= activeTarget.timestamp) state.actualCelebrated = true;
+      state.practiceEnd = null;
+      state.practiceActive = false;
+    } else {
+      state.actualCelebrated = true;
+    }
+
+    state.celebrating = true;
+    state.celebrationReason = reason;
+    clearMainTimer();
+    closeChrome();
+    if (state.activeSheet) closeSheet(state.activeSheet, false);
+    document.body.classList.add('is-celebrating', 'is-final');
+    if (isPractice) document.body.classList.add('is-practicing');
+    else document.body.classList.remove('is-practicing');
+    els.practiceCancel.hidden = true;
+
+    els.celebrationKicker.textContent = isPractice ? '跨年演练 · 完成' : 'THE NEW YEAR ARRIVES';
+    els.celebrationYear.textContent = String(year);
+    els.celebrationWords.textContent = '新年快乐';
+    els.celebrationTitle.setAttribute('aria-label', year + ' 新年快乐');
+    els.celebrationSub.textContent = isPractice
+      ? '演练完成 · 真实倒计时仍在继续'
+      : activeTarget.celebrateSub;
+    els.celebrationClose.textContent = isPractice ? '继续倒计时' : '回到倒计时';
+
+    els.celebration.hidden = false;
+    els.celebration.setAttribute('aria-hidden', 'false');
+    // Flush layout so the opacity transition runs every time.
+    void els.celebration.offsetWidth;
+    els.celebration.classList.add('is-open');
+
+    els.stage.setAttribute('aria-hidden', 'true');
+    els.finalLayer.setAttribute('aria-hidden', 'true');
+    Fireworks.start(prefs.theme);
+    playBell();
+    setTimeout(function () {
+      if (state.celebrating) {
+        try { els.celebrationClose.focus({ preventScroll: true }); } catch (err) {}
+      }
+    }, 220);
+
+    if (isPractice) {
+      state.celebrationAutoTimer = setTimeout(function () {
+        state.celebrationAutoTimer = null;
+        closeCelebration(true);
+      }, 12000);
+    }
+  }
+
+  function closeCelebration(fromAuto) {
+    if (!state.celebrating) return;
+    if (state.celebrationAutoTimer) {
+      clearTimeout(state.celebrationAutoTimer);
+      state.celebrationAutoTimer = null;
+    }
+    state.celebrating = false;
+    state.celebrationReason = null;
+    state.actualFinal = false;
+    state.practiceActive = false;
+    state.practiceEnd = null;
+    state.lastFinalShown = null;
+    state.lastDaysLength = null;
+
+    els.celebration.classList.remove('is-open');
+    els.celebration.setAttribute('aria-hidden', 'true');
+    Fireworks.stop(true);
+    document.body.classList.remove('is-celebrating', 'is-final', 'is-practicing');
+    els.practiceCancel.hidden = true;
+    els.finalLayer.setAttribute('aria-hidden', 'true');
+    els.stage.removeAttribute('aria-hidden');
+
+    renderClock();
+    if (!fromAuto) {
+      try {
+        els.syncPill.focus({ preventScroll: true });
+      } catch (err) {
+        // Focus management is optional.
+      }
+    }
+  }
+
+  /* ======================================================================
+     Formatting & custom target form
+     ====================================================================== */
+
+  function buildTimezoneOptions() {
+    els.customTz.replaceChildren();
+    TIMEZONE_CHOICES.forEach(function (pair) {
+      const option = document.createElement('option');
+      option.value = pair[0];
+      option.textContent = pair[1] + ' · ' + pair[0];
+      els.customTz.appendChild(option);
+    });
+  }
+
+  function ensureTimezoneOption(timeZone) {
+    if (!timeZone) return false;
+    if (!Array.from(els.customTz.options).some(function (option) { return option.value === timeZone; })) {
+      const option = document.createElement('option');
+      option.value = timeZone;
+      option.textContent = timeZone + ' · 自定义';
+      els.customTz.appendChild(option);
+    }
+    return true;
+  }
+
+  function fillCustomForm() {
+    let seed;
+    if (prefs.custom) {
+      seed = {
+        name: prefs.custom.name,
+        date: prefs.custom.date,
+        time: prefs.custom.time,
+        tz: prefs.custom.tz
+      };
+    } else {
+      const parts = getZonedParts(activeTarget.timestamp, activeTarget.tz);
+      seed = {
+        name: '',
+        date: parts.year + '-' + pad2(parts.month) + '-' + pad2(parts.day),
+        time: pad2(parts.hour) + ':' + pad2(parts.minute) + ':' + pad2(parts.second),
+        tz: activeTarget.tz
+      };
+    }
+    ensureTimezoneOption(seed.tz);
+    els.customName.value = seed.name || '';
+    els.customDate.value = seed.date;
+    els.customTime.value = normalizeTimeString(seed.time);
+    els.customTz.value = seed.tz;
+    hideCustomError();
+    updateCustomPreview();
+  }
+
+  function updateCustomPreview() {
+    const date = els.customDate.value;
+    const time = els.customTime.value;
+    const timeZone = els.customTz.value;
+    if (!date || !time || !timeZone) {
+      els.customHint.textContent = '填写日期、时间与时区后，会在此显示换算结果。';
+      return;
+    }
+    try {
+      const timestamp = zonedDateTimeToEpoch(date, time, timeZone);
+      const local = formatZonedDateTime(timestamp, timeZone);
+      const offset = zoneOffsetLabel(timestamp, timeZone);
+      const utc = formatUTCDateTime(timestamp);
+      const difference = timestamp - clockNow();
+      let suffix;
+      if (difference <= 0) {
+        suffix = ' · 已过去';
+      } else {
+        suffix = ' · 约 ' + humanizeDuration(difference) + '后';
+      }
+      els.customHint.textContent = '换算结果：' + local + '（' + offset + '）｜UTC ' + utc + suffix;
+    } catch (err) {
+      els.customHint.textContent = err && err.message ? err.message : '日期、时间或时区无效，请检查。';
+    }
+  }
+
+  function showCustomError(message) {
+    els.customError.textContent = message;
+    els.customError.hidden = false;
+  }
+
+  function hideCustomError() {
+    els.customError.hidden = true;
+    els.customError.textContent = '';
+  }
+
+  function applyCustomTargetFromForm(event) {
+    if (event) event.preventDefault();
+    hideCustomError();
+    const date = els.customDate.value;
+    const time = els.customTime.value;
+    const timeZone = els.customTz.value;
+    if (!date) {
+      showCustomError('请选择日期。');
+      els.customDate.focus();
+      return;
+    }
+    if (!time) {
+      showCustomError('请选择时间。');
+      els.customTime.focus();
+      return;
+    }
+    let timestamp;
+    try {
+      timestamp = zonedDateTimeToEpoch(date, time, timeZone);
+    } catch (err) {
+      showCustomError(err && err.message ? err.message : '无法解析所选日期与时间。');
+      return;
+    }
+    if (timestamp <= clockNow()) {
+      showCustomError('请选择一个未来的时刻，才能启动倒计时。');
+      return;
+    }
+    const normalizedName = els.customName.value.trim().replace(/\s+/g, ' ').slice(0, 24) || '自定义时刻';
+    const custom = {
+      name: normalizedName,
+      date: date,
+      time: normalizeTimeString(time),
+      tz: timeZone,
+      timestamp: timestamp
+    };
+    prefs.custom = custom;
+    prefs.activeTarget = 'custom';
+    savePrefs();
+    const target = targetFromCustom(custom);
+    closeSheet(els.settingsLayer, true);
+    setActiveTarget(target);
+  }
+
+  /* ======================================================================
+     Sheets, focus and chrome
+     ====================================================================== */
+
+  function getFocusable(root) {
+    if (!root) return [];
+    const nodes = root.querySelectorAll('button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), a[href], [tabindex]:not([tabindex="-1"])');
+    return Array.from(nodes).filter(function (node) {
+      if (node.hidden) return false;
+      if (node.getAttribute('aria-hidden') === 'true') return false;
+      return node.getClientRects().length > 0;
+    });
+  }
+
+  function openSheet(layer, trigger) {
+    if (state.celebrating) return;
+    if (state.activeSheet) closeSheet(state.activeSheet, false);
+    const triggerNode = trigger || document.activeElement;
+    layer._returnFocus = triggerNode;
+    if (layer._hideTimer) {
+      clearTimeout(layer._hideTimer);
+      layer._hideTimer = null;
+    }
+    layer.hidden = false;
+    layer.setAttribute('aria-hidden', 'false');
+    if (layer === els.settingsLayer) fillCustomForm();
+    if (layer === els.syncLayer) {
+      renderSyncSheet();
+      startSyncSheetTicker();
+    }
+    void layer.offsetWidth;
+    layer.classList.add('is-open');
+    state.activeSheet = layer;
+    document.body.classList.add('modal-open');
+    if (triggerNode && triggerNode.setAttribute) triggerNode.setAttribute('aria-expanded', 'true');
+    if (state.autoHideTimer) {
+      clearTimeout(state.autoHideTimer);
+      state.autoHideTimer = null;
+    }
+    const sheet = layer.querySelector('.sheet');
+    setTimeout(function () {
+      if (state.activeSheet === layer && sheet) {
+        try { sheet.focus({ preventScroll: true }); } catch (err) { sheet.focus(); }
+      }
+    }, 80);
+  }
+
+  function closeSheet(layer, restoreFocus) {
+    const targetLayer = layer || state.activeSheet;
+    if (!targetLayer) return;
+    const wasActive = state.activeSheet === targetLayer;
+    if (wasActive) {
+      state.activeSheet = null;
+      document.body.classList.remove('modal-open');
+      stopSyncSheetTicker();
+    }
+    if (targetLayer._hideTimer) {
+      clearTimeout(targetLayer._hideTimer);
+      targetLayer._hideTimer = null;
+    }
+    targetLayer.classList.remove('is-open');
+    targetLayer.setAttribute('aria-hidden', 'true');
+    targetLayer._hideTimer = setTimeout(function () {
+      if (!targetLayer.classList.contains('is-open')) targetLayer.hidden = true;
+    }, 360);
+    if (targetLayer._returnFocus) {
+      if (targetLayer._returnFocus.setAttribute) targetLayer._returnFocus.setAttribute('aria-expanded', 'false');
+      if (restoreFocus !== false) {
+        try { targetLayer._returnFocus.focus({ preventScroll: true }); } catch (err) {}
+      }
+    }
+    if (wasActive) {
+      if (state.chromeOpen) scheduleChromeHide();
+      else {
+        if (state.autoHideTimer) {
+          clearTimeout(state.autoHideTimer);
+          state.autoHideTimer = null;
+        }
+      }
+    }
+  }
+
+  function closeAnySheet(restoreFocus) {
+    if (state.activeSheet) closeSheet(state.activeSheet, restoreFocus);
+  }
+
+  function scheduleChromeHide() {
+    if (state.autoHideTimer) {
+      clearTimeout(state.autoHideTimer);
+      state.autoHideTimer = null;
+    }
+    if (!state.chromeOpen || state.activeSheet || state.celebrating) return;
+    state.autoHideTimer = setTimeout(function () {
+      state.autoHideTimer = null;
+      if (state.chromeOpen && !state.activeSheet && !document.body.classList.contains('modal-open')) {
+        closeChrome();
+      }
+    }, 12000);
+  }
+
+  function openChrome() {
+    if (state.celebrating || state.actualFinal || state.practiceActive || state.activeSheet) return;
+    state.chromeOpen = true;
+    document.body.classList.add('chrome-open');
+    els.chromeTop.inert = false;
+    els.chromeBottom.inert = false;
+    els.chromeTop.setAttribute('aria-hidden', 'false');
+    els.chromeBottom.setAttribute('aria-hidden', 'false');
+    scheduleChromeHide();
+  }
+
+  function toggleChrome() {
+    if (state.chromeOpen) closeChrome();
+    else openChrome();
+  }
+
+  function toast(message) {
+    if (!message) return;
+    els.toastText.textContent = message;
+    els.toast.classList.add('is-visible');
+    if (state.toastTimer) clearTimeout(state.toastTimer);
+    state.toastTimer = setTimeout(function () {
+      state.toastTimer = null;
+      els.toast.classList.remove('is-visible');
+    }, 3400);
+  }
+
+  function showToast(message) {
+    toast(message);
+  }
+
+  function trapFocus(event, root) {
+    if (!root) return;
+    const focusable = getFocusable(root);
+    if (!focusable.length) {
+      event.preventDefault();
+      return;
+    }
+    const first = focusable[0];
+    const last = focusable[focusable.length - 1];
+    const active = document.activeElement;
+    if (event.shiftKey) {
+      if (active === first || active === root || !root.contains(active)) {
+        event.preventDefault();
+        last.focus();
+      }
+    } else if (active === last || active === root || !root.contains(active)) {
+      event.preventDefault();
+      first.focus();
+    }
+  }
+
+  function handleGlobalKeydown(event) {
+    const key = event.key;
+    const targetTag = (document.activeElement && document.activeElement.tagName || '').toLowerCase();
+    const typing = targetTag === 'input' || targetTag === 'select' || targetTag === 'textarea';
+
+    if (key === 'Tab') {
+      if (state.celebrating) {
+        trapFocus(event, els.celebration);
+        return;
+      }
+      if (state.activeSheet) {
+        trapFocus(event, state.activeSheet);
+        return;
+      }
+    }
+
+    if (key === 'Escape') {
+      if (state.celebrating) {
+        event.preventDefault();
+        closeCelebration();
+        return;
+      }
+      if (state.activeSheet) {
+        event.preventDefault();
+        closeSheet(state.activeSheet, true);
+        return;
+      }
+      if (state.practiceEnd !== null) {
+        event.preventDefault();
+        cancelPractice();
+        return;
+      }
+      if (state.chromeOpen) {
+        event.preventDefault();
+        closeChrome();
+        return;
+      }
+    }
+
+    if (event.defaultPrevented || event.metaKey || event.ctrlKey || event.altKey || typing) return;
+    if (state.celebrating || state.activeSheet) return;
+
+    if (key === 's' || key === 'S') {
+      if (!state.actualFinal && state.practiceEnd === null) {
+        event.preventDefault();
+        toggleChrome();
+      }
+      return;
+    }
+    if (key === 'p' || key === 'P') {
+      if (!state.actualFinal && state.practiceEnd === null) {
+        event.preventDefault();
+        startPractice();
+      }
+      return;
+    }
+    if (key === 'm' || key === 'M') {
+      event.preventDefault();
+      setMuted(!prefs.muted);
+    }
+  }
+
+  /* ======================================================================
+     Fit-to-viewport countdown (CSS clamp/vw/vh is the graceful fallback)
+     ====================================================================== */
+
+  function requestFit() {
+    if (state.fitRaf) return;
+    state.fitRaf = requestAnimationFrame(function () {
+      state.fitRaf = 0;
+      fitCountdown();
+    });
+  }
+
+  function fitCountdown() {
+    const cd = els.countdown;
+    const wrap = els.countdownWrap;
+    if (!cd || !wrap) return;
+    const stacked = window.innerWidth < 700 && window.innerHeight > window.innerWidth;
+    cd.classList.toggle('is-stacked', stacked);
+
+    // Measure at a known font-size, then solve linearly for the available width.
+    cd.style.setProperty('--digit-size', '100px');
+    const natural = cd.getBoundingClientRect().width;
+    if (!natural) {
+      cd.style.removeProperty('--digit-size');
+      return;
+    }
+    const availableWidth = Math.max(80, wrap.clientWidth - 4);
+    let fitted = (availableWidth / natural) * 100;
+
+    const viewportHeight = window.innerHeight || 700;
+    let heightCap;
+    if (stacked) {
+      heightCap = (viewportHeight * 0.7 - 110) / 1.95;
+    } else {
+      heightCap = (viewportHeight * 0.64 - 68) / 0.8;
+    }
+
+    fitted = Math.min(fitted, heightCap);
+    fitted = clamp(fitted, 40, 520);
+    cd.style.setProperty('--digit-size', fitted.toFixed(2) + 'px');
+  }
+
+  /* ======================================================================
+     Event wiring
+     ====================================================================== */
+
+  function bindEvents() {
+    // Tap anywhere on the stage toggles the chrome; interactive controls never do.
+    els.app.addEventListener('click', function (event) {
+      if (state.celebrating || state.actualFinal || state.practiceEnd !== null) return;
+      if (state.activeSheet || document.body.classList.contains('modal-open')) return;
+      const target = event.target;
+      if (!(target instanceof Element)) return;
+      if (target.closest('button, a, input, select, textarea, label, [data-no-toggle], .sheet-layer, .celebration')) return;
+      toggleChrome();
+    });
+
+    els.syncPill.addEventListener('click', function () {
+      openSheet(els.syncLayer, els.syncPill);
+    });
+    els.settingsBtn.addEventListener('click', function () {
+      openSheet(els.settingsLayer, els.settingsBtn);
+    });
+    els.settingsClose.addEventListener('click', function () { closeSheet(els.settingsLayer, true); });
+    els.settingsScrim.addEventListener('click', function () { closeSheet(els.settingsLayer, true); });
+    els.syncClose.addEventListener('click', function () { closeSheet(els.syncLayer, true); });
+    els.syncScrim.addEventListener('click', function () { closeSheet(els.syncLayer, true); });
+
+    els.syncPill.addEventListener('pointerdown', function (event) { event.stopPropagation(); });
+    els.celebration.addEventListener('click', function () {
+      closeCelebration();
+    });
+
+    targetButtons.forEach(function (button) {
+      button.addEventListener('click', function () {
+        const choice = button.dataset.targetChoice;
+        if (choice !== 'newyear' && choice !== 'spring') return;
+        if (activeTarget.key === choice) {
+          if (button.closest('#settingsLayer')) closeSheet(els.settingsLayer, true);
+          return;
+        }
+        const target = makePreset(choice);
+        setActiveTarget(target);
+        if (button.closest('#settingsLayer')) closeSheet(els.settingsLayer, true);
+      });
+    });
+
+    els.customChoiceBtn.addEventListener('click', function () {
+      if (!prefs.custom) {
+        openSheet(els.settingsLayer, els.customChoiceBtn);
+        return;
+      }
+      if (activeTarget.key === 'custom') {
+        openSheet(els.settingsLayer, els.customChoiceBtn);
+        return;
+      }
+      const target = targetFromCustom(prefs.custom);
+      setActiveTarget(target);
+    });
+
+    fontButtons.forEach(function (button) {
+      button.addEventListener('click', function () {
+        applyFont(button.dataset.fontChoice, true);
+        requestFit();
+        scheduleChromeHide();
+      });
+    });
+
+    themeButtons.forEach(function (button) {
+      button.addEventListener('click', function () {
+        applyTheme(button.dataset.themeChoice, true);
+        scheduleChromeHide();
+      });
+    });
+
+    els.soundBtn.addEventListener('click', function () {
+      ensureAudio();
+      setMuted(!prefs.muted);
+      scheduleChromeHide();
+    });
+    els.soundSwitch.addEventListener('click', function () {
+      ensureAudio();
+      setMuted(!prefs.muted);
+    });
+
+    els.wakeBtn.addEventListener('click', function () {
+      wakeKeeper.toggle();
+      scheduleChromeHide();
+    });
+    els.wakeSwitch.addEventListener('click', function () {
+      wakeKeeper.toggle();
+    });
+
+    els.practiceBtn.addEventListener('click', function () {
+      ensureAudio();
+      startPractice();
+    });
+    els.practiceCancel.addEventListener('click', function (event) {
+      event.stopPropagation();
+      cancelPractice();
+    });
+
+    els.customForm.addEventListener('submit', applyCustomTargetFromForm);
+    els.customForm.addEventListener('input', function () {
+      hideCustomError();
+      updateCustomPreview();
+    });
+    els.customForm.addEventListener('change', function () {
+      hideCustomError();
+      updateCustomPreview();
+    });
+
+    els.resyncBtn.addEventListener('click', function () {
+      syncNow({ manual: true });
+      renderSyncSheet();
+    });
+    if (els.resyncTopBtn) {
+      els.resyncTopBtn.addEventListener('click', function () {
+        syncNow({ manual: true });
+        renderSyncSheet();
+      });
+    }
+
+    chromeAutoHideResetters();
+    bindGlobalInteraction();
+  }
+
+  function chromeAutoHideResetters() {
+    const reset = function () {
+      if (state.chromeOpen) scheduleChromeHide();
+    };
+    els.chromeTop.addEventListener('pointerdown', reset, true);
+    els.chromeBottom.addEventListener('pointerdown', reset, true);
+    els.chromeTop.addEventListener('focusin', reset, true);
+    els.chromeBottom.addEventListener('focusin', reset, true);
+  }
+
+  function kickCursor() {
+    document.body.classList.remove('cursor-idle');
+    if (state.cursorTimer) clearTimeout(state.cursorTimer);
+    state.cursorTimer = setTimeout(function () {
+      state.cursorTimer = null;
+      if (!state.chromeOpen && !state.activeSheet && !state.celebrating && document.visibilityState === 'visible') {
+        document.body.classList.add('cursor-idle');
+      }
+    }, 2800);
+  }
+
+  function bindGlobalInteraction() {
+    window.addEventListener('pointerdown', function (event) {
+      if (event.pointerType === 'mouse' && event.button !== 0) return;
+      if (!prefs.muted) ensureAudio();
+      const target = event.target;
+      const onWakeControl = target instanceof Element && target.closest('#wakeBtn, #wakeSwitch');
+      if (wakeKeeper.pref && wakeKeeper.supported && !wakeKeeper.sentinel && !onWakeControl) {
+        wakeKeeper.acquire(false);
+      }
+      kickCursor();
+    }, { passive: true, capture: true });
+
+    window.addEventListener('pointermove', function (event) {
+      if (event.pointerType === 'mouse') kickCursor();
+    }, { passive: true });
+
+    window.addEventListener('keydown', handleGlobalKeydown);
+
+    window.addEventListener('resize', requestFit, { passive: true });
+    window.addEventListener('orientationchange', function () {
+      setTimeout(requestFit, 260);
+    }, { passive: true });
+    if (window.visualViewport) {
+      window.visualViewport.addEventListener('resize', requestFit, { passive: true });
+    }
+
+    document.addEventListener('visibilitychange', function () {
+      if (document.visibilityState === 'hidden') {
+        state.lastHiddenAt = Date.now();
+        if (wakeKeeper.sentinel) wakeKeeper.release();
+        return;
+      }
+      if (wakeKeeper.pref && wakeKeeper.supported && !wakeKeeper.sentinel) wakeKeeper.acquire(false);
+      if (!prefs.muted) {
+        if (audioState.ctx && audioState.ctx.state !== 'running') {
+          const resumed = audioState.ctx.resume();
+          if (resumed && typeof resumed.catch === 'function') resumed.catch(function () {});
+        }
+      }
+      if (!state.celebrating) renderClock();
+      requestFit();
+      const hiddenFor = state.lastHiddenAt ? Date.now() - state.lastHiddenAt : 0;
+      const stale = !sync.lastAttemptAt || Date.now() - sync.lastAttemptAt > 60000 || hiddenFor > 60000;
+      if (stale && navigator.onLine) syncNow({ silent: true });
+    });
+
+    window.addEventListener('online', function () {
+      syncNow({ silent: true });
+    });
+    window.addEventListener('offline', function () {
+      if (sync.inFlight) return;
+      if (clock.source === 'network') {
+        sync.status = 'cached';
+        sync.source = clock.sourceName;
+        sync.offsetMs = clock.offsetMs;
+        sync.rttMs = clock.rttMs;
+        sync.lastSyncAt = clock.lastSyncAt;
+      } else {
+        sync.status = 'local';
+      }
+      updateSyncUI();
+    });
+
+    window.addEventListener('pagehide', function () {
+      if (wakeKeeper.sentinel) wakeKeeper.release();
+    });
+    window.addEventListener('pageshow', function () {
+      if (wakeKeeper.pref && wakeKeeper.supported && !wakeKeeper.sentinel) wakeKeeper.acquire(false);
+    });
+  }
+
+  /* ======================================================================
+     Init
+     ====================================================================== */
+
+  function init() {
+    buildTimezoneOptions();
+    applyTheme(prefs.theme, false);
+    applyFont(prefs.font, false);
+    activeTarget = resolveActiveTarget();
+    anchorLocalClock();
+    updateSoundUI();
+    updateWakeUI();
+    updateTargetUI();
+    updateHeroCopy();
+    bindEvents();
+
+    els.chromeTop.inert = true;
+    els.chromeBottom.inert = true;
+    els.chromeTop.setAttribute('aria-hidden', 'true');
+    els.chromeBottom.setAttribute('aria-hidden', 'true');
+    closeChrome();
+
+    updateSyncUI();
+    renderClock();
+    fitCountdown();
+    document.body.classList.remove('booting');
+    state.initialized = true;
+
+    if (document.fonts) {
+      if (document.fonts.ready) {
+        document.fonts.ready.then(requestFit).catch(function () {});
+      }
+      if (typeof document.fonts.addEventListener === 'function') {
+        document.fonts.addEventListener('loadingdone', requestFit);
+      }
+      loadCurrentFont();
+      setTimeout(preloadOtherFonts, 1500);
+      const fontLink = document.getElementById('fontStylesheet');
+      if (fontLink) {
+        const warmFonts = function () {
+          loadCurrentFont();
+          if (document.fonts.ready) document.fonts.ready.then(requestFit).catch(function () {});
+          setTimeout(preloadOtherFonts, 300);
+        };
+        if (fontLink.dataset.loaded === '1') warmFonts();
+        else fontLink.addEventListener('load', warmFonts, { once: true });
+      }
+    }
+
+    if (wakeKeeper.pref) wakeKeeper.acquire(false);
+    updateWakeUI();
+
+    syncNow({ initial: true });
+
+    setInterval(function () {
+      if (navigator.onLine) syncNow({ silent: true });
+    }, SYNC_INTERVAL);
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', init, { once: true });
+  } else {
+    init();
+  }
+})();
+
+</script>
+</body>
+</html>
+<!--
+部署到 GitHub Pages（3 步）：
+1. 在 GitHub 新建公开仓库，把本文件作为仓库根目录的 index.html 上传。
+2. 打开仓库 Settings → Pages，Source 选 Deploy from a branch，Branch 选 main / (root) 后 Save。
+3. 等 1–2 分钟，访问 https://<你的用户名>.github.io/<仓库名>/，用 iPhone Safari 打开并「添加到主屏幕」。
+-->
